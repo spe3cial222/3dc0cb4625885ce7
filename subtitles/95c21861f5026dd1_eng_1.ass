@@ -1,0 +1,403 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,0
+Style: Title,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0030,0050,0
+Style: Next Title,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0020,0040,0120,0
+Style: RightSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0300,0020,0080,0
+Style: LeftSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0120,0400,0040,0
+Style: EpNum,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0430,0020,0260,0
+Style: LowerLeft,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0400,0020,0
+Style: LowerRight,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0400,0020,0020,0
+Style: DefaultRaise,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0060,0
+Style: DefaultLower,Arial,20,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.27,0:00:02.73,Default,,0000,0000,0000,,Akane, can you hear me?
+Dialogue: 0,0:00:05.06,0:00:06.44,Default,,0000,0000,0000,,I'm going to pick you up, okay?
+Dialogue: 0,0:01:51.13,0:01:51.96,Default,,0000,0000,0000,,Is he picking up?
+Dialogue: 0,0:01:53.46,0:01:57.22,Default,,0000,0000,0000,,{\an8}Episode 10:\NI'll Definitely Be Hurt Someday
+Dialogue: 0,0:01:54.51,0:01:55.34,Default,,0000,0000,0000,,No.
+Dialogue: 0,0:01:58.18,0:02:00.55,Default,,0000,0000,0000,,His tutoring session\Nmight be going overtime.
+Dialogue: 0,0:02:01.39,0:02:05.22,Default,,0000,0000,0000,,Even still,\Nit's not like him not to let us know.
+Dialogue: 0,0:02:05.22,0:02:07.18,Default,,0000,0000,0000,,Who knows? Maybe he's out with a girl.
+Dialogue: 0,0:02:07.69,0:02:10.60,Default,,0000,0000,0000,,I mean, how suspicious\Nwas that call he got the other day?
+Dialogue: 0,0:02:12.06,0:02:13.94,Default,,0000,0000,0000,,Yamada's not that kind of character.
+Dialogue: 0,0:02:14.44,0:02:16.36,Default,,0000,0000,0000,,You don't get him, Prez.
+Dialogue: 0,0:02:17.11,0:02:21.87,Default,,0000,0000,0000,,You need to stay on your toes,\Nor you'll lose him to some random girl.
+Dialogue: 0,0:02:27.58,0:02:28.71,Default,,0000,0000,0000,,I know that.
+Dialogue: 0,0:02:31.63,0:02:32.75,Default,,0000,0000,0000,,I know...
+Dialogue: 0,0:02:33.13,0:02:34.46,Default,,0000,0000,0000,,so don't pressure me like that.
+Dialogue: 0,0:02:38.05,0:02:42.39,Default,,0000,0000,0000,,If it's tearing you up inside like that,\Nyou might as well tell him.
+Dialogue: 0,0:02:43.10,0:02:45.31,Default,,0000,0000,0000,,What's holding you back?
+Dialogue: 0,0:02:48.06,0:02:50.23,Default,,0000,0000,0000,,{\i1}One of these days, he'll meet someone.{\i0}
+Dialogue: 0,0:02:51.60,0:02:52.94,Default,,0000,0000,0000,,{\i1}I have a feeling that he will.{\i0}
+Dialogue: 0,0:02:57.78,0:03:00.24,Default,,0000,0000,0000,,Yamada, do you know GOS:E?
+Dialogue: 0,0:03:00.24,0:03:03.45,Default,,0000,0000,0000,,It's an FPS game. You play it, right?
+Dialogue: 0,0:03:03.66,0:03:07.41,Default,,0000,0000,0000,,Last night at around 22:00, you played me.\NDo you remember?
+Dialogue: 0,0:03:10.12,0:03:11.83,Default,,0000,0000,0000,,I'm Tsubaki Yukari from Class D.
+Dialogue: 0,0:03:12.29,0:03:15.54,Default,,0000,0000,0000,,I battled you under the name YT03.
+Dialogue: 0,0:03:15.71,0:03:17.84,Default,,0000,0000,0000,,{\an8}I GOT YOUR SNS\NFROM YOUR ACCOUNT
+Dialogue: 0,0:03:16.25,0:03:20.17,Default,,0000,0000,0000,,And if you don't mind,\NI'd like you to show me how you play.
+Dialogue: 0,0:03:17.84,0:03:21.34,Default,,0000,0000,0000,,{\an8}I DON'T REMEMBER THAT\NAT ALL...
+Dialogue: 0,0:03:22.01,0:03:22.84,Default,,0000,0000,0000,,Why?
+Dialogue: 0,0:03:23.30,0:03:25.26,Default,,0000,0000,0000,,I just have my reasons, that's why.
+Dialogue: 0,0:03:26.43,0:03:28.43,Default,,0000,0000,0000,,She thinks you cheated!
+Dialogue: 0,0:03:34.19,0:03:35.83,Default,,0000,0000,0000,,Once you've taken a look,\Nplease leave, okay?
+Dialogue: 0,0:03:35.83,0:03:36.70,Default,,0000,0000,0000,,Of course.
+Dialogue: 0,0:03:36.70,0:03:39.90,Default,,0000,0000,0000,,Tsubaki, watch my epic gameplay\Nlater, too!
+Dialogue: 0,0:04:03.93,0:04:06.43,Default,,0000,0000,0000,,The truth is, I was a little suspicious.
+Dialogue: 0,0:04:06.97,0:04:09.72,Default,,0000,0000,0000,,I didn't think anyone\Ncould play like that, not on skill alone.
+Dialogue: 0,0:04:14.31,0:04:17.86,Default,,0000,0000,0000,,I'm sorry. That was ignorant of me.
+Dialogue: 0,0:04:18.36,0:04:20.07,Default,,0000,0000,0000,,So there are people with amazing skills.
+Dialogue: 0,0:04:21.24,0:04:22.99,Default,,0000,0000,0000,,Shouldn't you be playing professionally?
+Dialogue: 0,0:04:31.29,0:04:33.66,Default,,0000,0000,0000,,{\i1}Just like I met you...{\i0}
+Dialogue: 0,0:04:38.84,0:04:39.92,Default,,0000,0000,0000,,{\i1}I know that one day...{\i0}
+Dialogue: 0,0:04:43.01,0:04:44.18,Default,,0000,0000,0000,,{\i1}you'll meet somebody, too.{\i0}
+Dialogue: 0,0:05:01.03,0:05:05.49,Default,,0000,0000,0000,,{\i1}For someone with such arresting\Ngood looks, he's quiet and reserved.{\i0}
+Dialogue: 0,0:05:06.53,0:05:10.53,Default,,0000,0000,0000,,{\i1}For someone who speaks so bluntly,\Nhe's actually pretty thoughtful.{\i0}
+Dialogue: 0,0:05:11.54,0:05:14.71,Default,,0000,0000,0000,,{\i1}Anyone who's good friends with him\Nknows that.{\i0}
+Dialogue: 0,0:05:15.96,0:05:16.92,Default,,0000,0000,0000,,{\i1}As well as...{\i0}
+Dialogue: 0,0:05:17.83,0:05:22.21,Default,,0000,0000,0000,,Yamada, when we worked together\Non the committee last week,
+Dialogue: 0,0:05:22.21,0:05:26.18,Default,,0000,0000,0000,,you really helped me out a lot, so...
+Dialogue: 0,0:05:26.55,0:05:28.68,Default,,0000,0000,0000,,Huh? Have you and I ever spoken?
+Dialogue: 0,0:05:29.72,0:05:32.14,Default,,0000,0000,0000,,{\i1}...the fact that you\Ncan also be a little cruel.{\i0}
+Dialogue: 0,0:05:33.18,0:05:34.73,Default,,0000,0000,0000,,Hey, did you hear?
+Dialogue: 0,0:05:34.73,0:05:38.31,Default,,0000,0000,0000,,Ms. Shiraishi of Class D\Nfinally confessed her feelings to Yamada!
+Dialogue: 0,0:05:38.31,0:05:39.27,Default,,0000,0000,0000,,Seriously?
+Dialogue: 0,0:05:39.27,0:05:41.07,Default,,0000,0000,0000,,But of course she got shot down.
+Dialogue: 0,0:05:41.07,0:05:44.57,Default,,0000,0000,0000,,No way. If Ms. Shiraishi\Ncan't get him, then who can?
+Dialogue: 0,0:05:44.57,0:05:45.99,Default,,0000,0000,0000,,Maybe he's not into girls?
+Dialogue: 0,0:05:45.99,0:05:46.82,Default,,0000,0000,0000,,For real?
+Dialogue: 0,0:05:46.82,0:05:49.57,Default,,0000,0000,0000,,{\an8}THEY'RE GOSSIPING ABOUT HIM\NLIKE IT'S A FREE-FOR-ALL...
+Dialogue: 0,0:05:46.82,0:05:51.41,Default,,0000,0000,0000,,{\an6}MATH II\NCORE EDITION
+Dialogue: 0,0:05:47.15,0:05:48.99,Default,,0000,0000,0000,,Come on! That would be such a waste!
+Dialogue: 0,0:05:49.82,0:05:51.66,Default,,0000,0000,0000,,{\an8}I FEEL A LITTLE SORRY\NFOR HIM.
+Dialogue: 0,0:05:51.49,0:05:54.20,Default,,0000,0000,0000,,{\an6}CLASS JOURNAL\NSECOND SEMESTER
+Dialogue: 0,0:05:54.20,0:05:56.75,Default,,0000,0000,0000,,We're second years,\Nand you still don't have a girlfriend.
+Dialogue: 0,0:05:54.58,0:05:58.58,Default,,0000,0000,0000,,{\an8}DAY DUTY
+Dialogue: 0,0:05:57.87,0:05:59.83,Default,,0000,0000,0000,,When someone as popular as you\Nstays single,
+Dialogue: 0,0:05:59.92,0:06:01.50,Default,,0000,0000,0000,,it'll set off all these false rumors.
+Dialogue: 0,0:06:02.84,0:06:06.84,Default,,0000,0000,0000,,{\an8}WEARY
+Dialogue: 0,0:06:04.00,0:06:06.13,Default,,0000,0000,0000,,Why should that matter to me,
+Dialogue: 0,0:06:06.13,0:06:07.26,Default,,0000,0000,0000,,what people say?
+Dialogue: 0,0:06:07.76,0:06:10.85,Default,,0000,0000,0000,,Well, I hear you, but people\Nare saying all kinds of things about you,
+Dialogue: 0,0:06:10.85,0:06:12.10,Default,,0000,0000,0000,,and I feel bad.
+Dialogue: 0,0:06:12.10,0:06:16.10,Default,,0000,0000,0000,,{\an8}MR. OKAMOTO DITCHED CLEANING AGAIN\NHE NEEDS TO BE PENALIZED SOMEHOW...
+Dialogue: 0,0:06:13.18,0:06:14.35,Default,,0000,0000,0000,,Don't you have a type?
+Dialogue: 0,0:06:15.14,0:06:16.10,Default,,0000,0000,0000,,Not really.
+Dialogue: 0,0:06:16.52,0:06:18.64,Default,,0000,0000,0000,,You must have some idea.\NEven you...
+Dialogue: 0,0:06:18.64,0:06:19.56,Default,,0000,0000,0000,,I don't.
+Dialogue: 0,0:06:20.27,0:06:22.06,Default,,0000,0000,0000,,Then what about your first crush?
+Dialogue: 0,0:06:22.06,0:06:23.15,Default,,0000,0000,0000,,I mean, it...
+Dialogue: 0,0:06:26.07,0:06:26.94,Default,,0000,0000,0000,,I don't have one.
+Dialogue: 0,0:06:28.03,0:06:29.11,Default,,0000,0000,0000,,{\i1}He sighed.{\i0}
+Dialogue: 0,0:06:31.62,0:06:33.62,Default,,0000,0000,0000,,- Sorry.\N- No, no, I'm sorry.
+Dialogue: 0,0:06:33.62,0:06:35.20,Default,,0000,0000,0000,,I shouldn't have pestered you.
+Dialogue: 0,0:06:36.95,0:06:39.71,Default,,0000,0000,0000,,{\an9}ASHAMED...
+Dialogue: 0,0:06:38.50,0:06:39.54,Default,,0000,0000,0000,,{\i1}Remorse.{\i0}
+Dialogue: 0,0:06:40.21,0:06:41.21,Default,,0000,0000,0000,,Um...
+Dialogue: 0,0:06:42.21,0:06:45.46,Default,,0000,0000,0000,,Um... um...
+Dialogue: 0,0:06:46.21,0:06:47.63,Default,,0000,0000,0000,,Come to think of it...
+Dialogue: 0,0:06:46.21,0:06:47.97,Default,,0000,0000,0000,,{\an8}GLOOM
+Dialogue: 0,0:06:48.92,0:06:52.55,Default,,0000,0000,0000,,years ago,\Nthere was a girl who liked me.
+Dialogue: 0,0:06:53.35,0:06:56.10,Default,,0000,0000,0000,,And everyone bullied her like crazy...
+Dialogue: 0,0:06:56.39,0:06:57.22,Default,,0000,0000,0000,,What?
+Dialogue: 0,0:06:56.47,0:06:57.22,Default,,0000,0000,0000,,{\an7}BULLIED?
+Dialogue: 0,0:06:57.39,0:07:00.06,Default,,0000,0000,0000,,...so she stopped coming to school.
+Dialogue: 0,0:07:05.32,0:07:09.28,Default,,0000,0000,0000,,But since I lived nearby, our teacher\Nwould send me to her house with handouts.
+Dialogue: 0,0:07:09.82,0:07:11.45,Default,,0000,0000,0000,,And that's how we got to be friends.
+Dialogue: 0,0:07:12.57,0:07:15.66,Default,,0000,0000,0000,,But when she did show up at school,
+Dialogue: 0,0:07:15.66,0:07:17.79,Default,,0000,0000,0000,,without me there,\Nit was like she didn't belong.
+Dialogue: 0,0:07:19.62,0:07:22.33,Default,,0000,0000,0000,,So I tried to stay by her side\Nas much as I could.
+Dialogue: 0,0:07:24.59,0:07:28.42,Default,,0000,0000,0000,,Then you liked that girl, too, Yamada.
+Dialogue: 0,0:07:31.30,0:07:32.64,Default,,0000,0000,0000,,{\i1}Akito...{\i0}
+Dialogue: 0,0:07:33.51,0:07:36.76,Default,,0000,0000,0000,,{\i1}let's always be together,\Neven after we're grown up.{\i0}
+Dialogue: 0,0:07:37.39,0:07:39.64,Default,,0000,0000,0000,,{\i1}I can't promise you that.{\i0}
+Dialogue: 0,0:07:41.73,0:07:45.27,Default,,0000,0000,0000,,I only did all that\Nbecause our teacher told me to.
+Dialogue: 0,0:07:45.27,0:07:46.77,Default,,0000,0000,0000,,That's all there was to it.
+Dialogue: 0,0:07:52.07,0:07:55.03,Default,,0000,0000,0000,,The bullying never stopped,\Nso she ended up transferring out.
+Dialogue: 0,0:07:57.66,0:08:00.62,Default,,0000,0000,0000,,But sometimes I remember her.
+Dialogue: 0,0:08:04.38,0:08:08.09,Default,,0000,0000,0000,,I made her cry really hard\Nthe last time we spoke.
+Dialogue: 0,0:08:09.38,0:08:13.68,Default,,0000,0000,0000,,And sometimes I wonder what\Nwould have been the right thing to say.
+Dialogue: 0,0:08:17.01,0:08:18.51,Default,,0000,0000,0000,,But I never found the answer.
+Dialogue: 0,0:08:20.43,0:08:23.81,Default,,0000,0000,0000,,And it all started to seem\Nlike such a pain.
+Dialogue: 0,0:08:26.06,0:08:29.94,Default,,0000,0000,0000,,So ever since then,\NI've never been comfortable around girls.
+Dialogue: 0,0:08:35.07,0:08:36.49,Default,,0000,0000,0000,,{\i1}I see.{\i0}
+Dialogue: 0,0:08:36.49,0:08:40.08,Default,,0000,0000,0000,,{\i1}So this guy doesn't have\Nmuch interest in himself.{\i0}
+Dialogue: 0,0:08:41.75,0:08:45.79,Default,,0000,0000,0000,,{\i1}That's why he doesn't really see\Nthe people who care about him.{\i0}
+Dialogue: 0,0:08:46.88,0:08:50.25,Default,,0000,0000,0000,,{\i1}Or else he's deliberately\Naverting his gaze from them.{\i0}
+Dialogue: 0,0:08:52.55,0:08:56.47,Default,,0000,0000,0000,,{\i1}Did he say it was a pain? Scary!{\i0}
+Dialogue: 0,0:08:56.47,0:08:59.18,Default,,0000,0000,0000,,{\i1}I'd better make sure\NI don't fall for this guy.{\i0}
+Dialogue: 0,0:08:57.97,0:09:01.06,Default,,0000,0000,0000,,{\an7}DAY DUTY\NAKITO YAMADA\NYUKARI TSUBAKI
+Dialogue: 0,0:09:00.81,0:09:03.89,Default,,0000,0000,0000,,{\i1}If I ever fall in love\Nwith someone this cruel...{\i0}
+Dialogue: 0,0:09:04.81,0:09:06.40,Default,,0000,0000,0000,,{\i1}I'll definitely be hurt someday.{\i0}
+Dialogue: 0,0:09:07.35,0:09:08.44,Default,,0000,0000,0000,,{\i1}I don't want that.{\i0}
+Dialogue: 0,0:09:09.61,0:09:12.61,Default,,0000,0000,0000,,{\an8}COLD COMPRESS
+Dialogue: 0,0:09:12.61,0:09:15.61,Default,,0000,0000,0000,,{\an8}HEAVING HEAVING
+Dialogue: 0,0:09:15.15,0:09:16.86,Default,,0000,0000,0000,,Delivery. Delivery...
+Dialogue: 0,0:09:16.86,0:09:17.70,Default,,0000,0000,0000,,Akane?
+Dialogue: 0,0:09:18.03,0:09:19.16,Default,,0000,0000,0000,,Can you drink some water?
+Dialogue: 0,0:09:21.16,0:09:22.45,Default,,0000,0000,0000,,I can't. I can't...
+Dialogue: 0,0:09:22.91,0:09:25.33,Default,,0000,0000,0000,,Have a little, even if you can't.
+Dialogue: 0,0:09:27.96,0:09:30.09,Default,,0000,0000,0000,,{\an8}GAG
+Dialogue: 0,0:09:28.63,0:09:30.09,Default,,0000,0000,0000,,{\an7}OKAY, SO SHE CAN'T...
+Dialogue: 0,0:09:37.34,0:09:38.97,Default,,0000,0000,0000,,{\i1}Her face is burning up.{\i0}
+Dialogue: 0,0:09:40.47,0:09:42.97,Default,,0000,0000,0000,,{\i1}This fever of hers,\Nit's really bad, isn't it?{\i0}
+Dialogue: 0,0:09:44.89,0:09:47.85,Default,,0000,0000,0000,,C-Cold.
+Dialogue: 0,0:09:58.70,0:10:00.16,Default,,0000,0000,0000,,{\i1}I feel awful.{\i0}
+Dialogue: 0,0:10:00.53,0:10:03.16,Default,,0000,0000,0000,,{\i1}I'm so hot. I'm cold.{\i0}
+Dialogue: 0,0:10:07.12,0:10:08.50,Default,,0000,0000,0000,,{\i1}What's going on?{\i0}
+Dialogue: 0,0:10:09.17,0:10:12.38,Default,,0000,0000,0000,,{\i1}Behind my eyes, my head is spinning.{\i0}
+Dialogue: 0,0:10:15.21,0:10:20.55,Default,,0000,0000,0000,,{\i1}What's happening to me right now?{\i0}
+Dialogue: 0,0:10:22.39,0:10:24.60,Default,,0000,0000,0000,,Akane? Akane?
+Dialogue: 0,0:10:25.52,0:10:26.39,Default,,0000,0000,0000,,Akane?
+Dialogue: 0,0:10:29.35,0:10:31.48,Default,,0000,0000,0000,,Where's your health insurance card?
+Dialogue: 0,0:10:32.27,0:10:34.48,Default,,0000,0000,0000,,Health in...
+Dialogue: 0,0:10:34.98,0:10:36.19,Default,,0000,0000,0000,,Health insurance card.
+Dialogue: 0,0:10:36.19,0:10:39.36,Default,,0000,0000,0000,,In my...
+Dialogue: 0,0:10:39.95,0:10:41.53,Default,,0000,0000,0000,,bag.
+Dialogue: 0,0:10:43.70,0:10:48.87,Default,,0000,0000,0000,,{\i1}Huh? I could have sworn Yamada\Nwas here just now.{\i0}
+Dialogue: 0,0:10:53.00,0:10:54.38,Default,,0000,0000,0000,,{\i1}Am I imagining things?{\i0}
+Dialogue: 0,0:10:54.92,0:10:56.92,Default,,0000,0000,0000,,{\an8}EVENING OUTPATIENT CLINIC\N6PM - 10PM\NRECEPTION
+Dialogue: 0,0:10:55.80,0:10:58.80,Default,,0000,0000,0000,,Ms. Kinoshita? Can you hear me?
+Dialogue: 0,0:10:59.13,0:11:00.84,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:11:01.43,0:11:03.93,Default,,0000,0000,0000,,I'm going to hook you up\Nto an I.V. drip now.
+Dialogue: 0,0:11:01.84,0:11:03.80,Default,,0000,0000,0000,,{\an8}{\i1}Still, I have to say...{\i0}
+Dialogue: 0,0:11:03.93,0:11:05.43,Default,,0000,0000,0000,,I'm going to roll up your sleeve.
+Dialogue: 0,0:11:04.35,0:11:06.47,Default,,0000,0000,0000,,{\an8}{\i1}it sure is noisy in here.{\i0}
+Dialogue: 0,0:11:13.15,0:11:17.53,Default,,0000,0000,0000,,{\i1}Huh? What time is it now?{\i0}
+Dialogue: 0,0:11:18.24,0:11:21.91,Default,,0000,0000,0000,,{\i1}So I fell asleep after that?{\i0}
+Dialogue: 0,0:11:22.74,0:11:26.41,Default,,0000,0000,0000,,{\i1}I never did make it to the store.{\i0}
+Dialogue: 0,0:11:27.49,0:11:32.71,Default,,0000,0000,0000,,{\i1}But I think I feel a tiny bit better.{\i0}
+Dialogue: 0,0:11:45.39,0:11:46.47,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:52.06,0:11:52.98,Default,,0000,0000,0000,,Why?
+Dialogue: 0,0:11:54.77,0:11:55.94,Default,,0000,0000,0000,,Why?
+Dialogue: 0,0:11:57.11,0:11:58.11,Default,,0000,0000,0000,,Why?
+Dialogue: 0,0:12:05.03,0:12:06.12,Default,,0000,0000,0000,,Cold!
+Dialogue: 0,0:12:11.50,0:12:16.38,DefaultRaise,,0000,0000,0000,,AIRING OUT\NTHE ROOM
+Dialogue: 0,0:12:11.66,0:12:13.12,Default,,0000,0000,0000,,{\an8}Why are you here?
+Dialogue: 0,0:12:16.63,0:12:17.75,Default,,0000,0000,0000,,{\an8}AHA
+Dialogue: 0,0:12:16.71,0:12:18.80,Default,,0000,0000,0000,,Aha! I get it! It's a dream!
+Dialogue: 0,0:12:18.80,0:12:19.96,Default,,0000,0000,0000,,I'm cold.
+Dialogue: 0,0:12:20.71,0:12:24.39,Default,,0000,0000,0000,,Achoo! Achoo! Achoo!
+Dialogue: 0,0:12:22.88,0:12:24.39,Default,,0000,0000,0000,,{\an7}THAT'S SOME\NHARD-CORE SNEEZING...
+Dialogue: 0,0:12:27.01,0:12:30.35,Default,,0000,0000,0000,,So you can stand up now.\NHow are you feeling?
+Dialogue: 0,0:12:31.27,0:12:33.06,Default,,0000,0000,0000,,Huh? Surprised?
+Dialogue: 0,0:12:33.06,0:12:34.77,Default,,0000,0000,0000,,I don't mean it that way.
+Dialogue: 0,0:12:34.94,0:12:36.15,Default,,0000,0000,0000,,Wait, so this isn't a dream?
+Dialogue: 0,0:12:36.15,0:12:38.32,Default,,0000,0000,0000,,Why are you here?\NIf you catch this, it'll be bad!
+Dialogue: 0,0:12:37.77,0:12:43.03,Default,,0000,0000,0000,,{\an4}SPLITTING HEADACHE\NAND DIZZINESS\NDUE TO SUDDEN\NOUTBURST
+Dialogue: 0,0:12:37.77,0:12:43.03,Default,,0000,0000,0000,,{\an8}POUND\NPOUND
+Dialogue: 0,0:12:38.32,0:12:39.69,Default,,0000,0000,0000,,Ouch.
+Dialogue: 0,0:12:39.69,0:12:43.03,Default,,0000,0000,0000,,I'll explain it all to you,\Nso you should go back to bed.
+Dialogue: 0,0:12:43.53,0:12:46.45,Default,,0000,0000,0000,,You couldn't even drink any water,\Nso you were in really bad shape.
+Dialogue: 0,0:12:48.99,0:12:50.12,Default,,0000,0000,0000,,Okay.
+Dialogue: 0,0:12:55.08,0:12:57.33,Default,,0000,0000,0000,,So how are you feeling?
+Dialogue: 0,0:12:58.92,0:13:02.13,Default,,0000,0000,0000,,Now that you mention it, when I woke up,
+Dialogue: 0,0:13:02.13,0:13:04.51,Default,,0000,0000,0000,,I thought that I\Nwas starting to feel a little better.
+Dialogue: 0,0:13:03.51,0:13:05.09,Default,,0000,0000,0000,,{\an8}I WONDER WHY...
+Dialogue: 0,0:13:06.34,0:13:07.76,Default,,0000,0000,0000,,That's a good thing, then.
+Dialogue: 0,0:13:08.26,0:13:11.64,Default,,0000,0000,0000,,When I stopped by to check on you,\Nyou'd collapsed by the bike racks.
+Dialogue: 0,0:13:11.64,0:13:12.47,Default,,0000,0000,0000,,Is that right?
+Dialogue: 0,0:13:13.31,0:13:18.56,Default,,0000,0000,0000,,{\i1}Come to think of it, I did think\NI saw someone that looked like Yamada.{\i0}
+Dialogue: 0,0:13:13.81,0:13:16.31,Default,,0000,0000,0000,,{\an8}So first I carried you here.
+Dialogue: 0,0:13:19.06,0:13:22.40,Default,,0000,0000,0000,,{\i1}That means that it really was\N Yamada who helped me.{\i0}
+Dialogue: 0,0:13:23.44,0:13:25.32,Default,,0000,0000,0000,,But you seemed really sick, so...
+Dialogue: 0,0:13:26.11,0:13:29.74,Default,,0000,0000,0000,,{\i1}Did he come to check on me\Nbecause he was worried?{\i0}
+Dialogue: 0,0:13:31.04,0:13:35.83,Default,,0000,0000,0000,,{\an8}{\i1}He could have caught my cold himself,\Nbut he stayed with me anyway?{\i0}
+Dialogue: 0,0:13:34.25,0:13:36.87,Default,,0000,0000,0000,,{\an1}COMPASSION...
+Dialogue: 0,0:13:37.21,0:13:39.38,Default,,0000,0000,0000,,{\an8}{\i1}Why would he be so nice...{\i0}
+Dialogue: 0,0:13:37.88,0:13:42.30,Default,,0000,0000,0000,,I found a hospital that was open at night,\Nand took you there.
+Dialogue: 0,0:13:40.63,0:13:42.30,Default,,0000,0000,0000,,{\an8}{\i1}to someone like me?{\i0}
+Dialogue: 0,0:13:46.05,0:13:46.88,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:48.34,0:13:49.30,Default,,0000,0000,0000,,I'm so happy!
+Dialogue: 0,0:13:49.80,0:13:51.51,Default,,0000,0000,0000,,Thank you so much, Yamada!
+Dialogue: 0,0:13:52.52,0:13:54.64,Default,,0000,0000,0000,,You don't know\Nhow exhausted I was on my own!
+Dialogue: 0,0:13:55.48,0:13:57.35,Default,,0000,0000,0000,,You saved my life!
+Dialogue: 0,0:13:58.06,0:14:01.40,Default,,0000,0000,0000,,I don't know\Nhow I'm ever going to repay you!
+Dialogue: 0,0:14:01.40,0:14:06.15,DefaultRaise,,0000,0000,0000,,HIGHLY EMOTIONAL DUE TO HER FEVER
+Dialogue: 0,0:14:01.86,0:14:02.73,Default,,0000,0000,0000,,{\an8}You're an angel!
+Dialogue: 0,0:14:01.95,0:14:06.15,Default,,0000,0000,0000,,{\an9}THANK YOU\NFOR BEING BORN
+Dialogue: 0,0:14:02.73,0:14:04.19,Default,,0000,0000,0000,,{\an8}Uh, right.
+Dialogue: 0,0:14:03.32,0:14:06.15,Default,,0000,0000,0000,,{\an7}SCARY
+Dialogue: 0,0:14:05.03,0:14:07.03,Default,,0000,0000,0000,,{\an8}So, as I was saying...
+Dialogue: 0,0:14:07.86,0:14:11.66,Default,,0000,0000,0000,,I said you were cold when you're so kind!\NI'm sorry!
+Dialogue: 0,0:14:12.16,0:14:13.87,Default,,0000,0000,0000,,Did you ever say that to me?
+Dialogue: 0,0:14:13.45,0:14:17.92,Default,,0000,0000,0000,,{\an8}IF YOU CATCH THIS,\NI'LL TAKE CARE OF YOU
+Dialogue: 0,0:14:13.87,0:14:16.87,Default,,0000,0000,0000,,But you were kind from the start!
+Dialogue: 0,0:14:16.87,0:14:18.75,Default,,0000,0000,0000,,If you move around like that, you'll fall.
+Dialogue: 0,0:14:18.75,0:14:21.63,Default,,0000,0000,0000,,Hey. Sorry, I stepped on it.
+Dialogue: 0,0:14:21.63,0:14:22.46,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:23.13,0:14:25.05,Default,,0000,0000,0000,,That book...
+Dialogue: 0,0:14:25.05,0:14:29.80,Default,,0000,0000,0000,,{\an4}TO YOU, WHO HAS GONE\NTHROUGH A BREAKUP\NYUKO HAMAURA
+Dialogue: 0,0:14:26.42,0:14:29.34,Default,,0000,0000,0000,,I didn't have anything to do,\Nso I borrowed it and started reading.
+Dialogue: 0,0:14:30.14,0:14:31.93,Default,,0000,0000,0000,,Isn't this a great book?
+Dialogue: 0,0:14:31.93,0:14:34.97,Default,,0000,0000,0000,,It totally saved me, you know!
+Dialogue: 0,0:14:35.47,0:14:36.85,Default,,0000,0000,0000,,I didn't really get it.
+Dialogue: 0,0:14:36.68,0:14:40.31,Default,,0000,0000,0000,,{\an8}IT PUT ME TO SLEEP
+Dialogue: 0,0:14:37.35,0:14:39.85,Default,,0000,0000,0000,,Well, it's not something\Nyou could relate to.
+Dialogue: 0,0:14:39.85,0:14:42.94,Default,,0000,0000,0000,,I'm pretty sure\Nyou're the type who does the dumping.
+Dialogue: 0,0:14:42.94,0:14:46.19,Default,,0000,0000,0000,,{\an8}MEDICINE FOR A BROKEN HEART\NTO THE NEW YOU
+Dialogue: 0,0:14:43.48,0:14:44.78,Default,,0000,0000,0000,,No, I wouldn't say that.
+Dialogue: 0,0:14:44.78,0:14:46.19,Default,,0000,0000,0000,,Come on, come on!
+Dialogue: 0,0:14:46.19,0:14:47.95,Default,,0000,0000,0000,,DUE TO HIGH FEVER
+Dialogue: 0,0:14:46.44,0:14:48.65,Default,,0000,0000,0000,,{\an8}You've been really keyed up and scary.
+Dialogue: 0,0:14:50.20,0:14:51.74,Default,,0000,0000,0000,,Ow, ow, ow.
+Dialogue: 0,0:14:50.70,0:14:54.70,Default,,0000,0000,0000,,{\an8}HER HEAD HURTS BECAUSE\N SHE GOT CARRIED AWAY...
+Dialogue: 0,0:14:52.24,0:14:56.04,Default,,0000,0000,0000,,Well, I'm sure it's tough\Nfor the dumpers, too, in their own way.
+Dialogue: 0,0:14:56.54,0:14:59.96,Default,,0000,0000,0000,,But you're especially kind,\Nso it must be draining for you.
+Dialogue: 0,0:15:05.50,0:15:06.51,Default,,0000,0000,0000,,I...
+Dialogue: 0,0:15:07.92,0:15:12.05,Default,,0000,0000,0000,,I'm not the good guy you think I am.
+Dialogue: 0,0:15:15.76,0:15:17.73,Default,,0000,0000,0000,,That's the same look Takuma gave me.
+Dialogue: 0,0:15:18.93,0:15:24.35,Default,,0000,0000,0000,,Like he was sorry and exhausted\Nand he wished he could just disappear.
+Dialogue: 0,0:15:24.53,0:15:26.06,Default,,0000,0000,0000,,It's all right. I don't mind.
+Dialogue: 0,0:15:26.06,0:15:27.32,Default,,0000,0000,0000,,That's what romance is about.
+Dialogue: 0,0:15:27.32,0:15:28.36,Default,,0000,0000,0000,,That's just how it is.
+Dialogue: 0,0:15:29.95,0:15:31.45,Default,,0000,0000,0000,,Even though he cheated on you?
+Dialogue: 0,0:15:32.28,0:15:33.28,Default,,0000,0000,0000,,Well...
+Dialogue: 0,0:15:33.82,0:15:35.49,Default,,0000,0000,0000,,now that it's in the past...
+Dialogue: 0,0:15:36.04,0:15:40.87,Default,,0000,0000,0000,,sometimes I'm glad that he was upfront\Nabout dumping me instead of lying.
+Dialogue: 0,0:15:41.87,0:15:43.96,Default,,0000,0000,0000,,{\i1}Sorry, Akane.{\i0}
+Dialogue: 0,0:15:43.96,0:15:47.05,Default,,0000,0000,0000,,Because I ended up\Nnot having to feel truly humiliated.
+Dialogue: 0,0:15:48.34,0:15:49.17,Default,,0000,0000,0000,,{\i1}Sorry.{\i0}
+Dialogue: 0,0:15:49.92,0:15:50.76,Default,,0000,0000,0000,,{\i1}Sorry.{\i0}
+Dialogue: 0,0:15:51.18,0:15:53.59,Default,,0000,0000,0000,,I knew that nothing I said\Nwould change his mind,
+Dialogue: 0,0:15:53.59,0:15:56.60,Default,,0000,0000,0000,,so I just accepted the breakup right away.
+Dialogue: 0,0:15:58.43,0:15:59.43,Default,,0000,0000,0000,,{\i1}Fine.{\i0}
+Dialogue: 0,0:16:00.35,0:16:01.35,Default,,0000,0000,0000,,Someday...
+Dialogue: 0,0:16:01.35,0:16:04.56,Default,,0000,0000,0000,,when I've become a memory\Nhe looks back on,
+Dialogue: 0,0:16:04.56,0:16:08.86,Default,,0000,0000,0000,,I'd rather he remembered me smiling,\Ninstead of crying and wailing.
+Dialogue: 0,0:16:09.99,0:16:11.82,Default,,0000,0000,0000,,I want him to think...
+Dialogue: 0,0:16:12.32,0:16:14.99,Default,,0000,0000,0000,,"She was a great girl.\NI shouldn't have let her go."
+Dialogue: 0,0:16:17.45,0:16:19.20,Default,,0000,0000,0000,,Don't you think that's better?
+Dialogue: 0,0:16:25.33,0:16:26.79,Default,,0000,0000,0000,,{\i1}Did you...{\i0}
+Dialogue: 0,0:16:28.09,0:16:29.42,Default,,0000,0000,0000,,{\i1}feel sorry for me?{\i0}
+Dialogue: 0,0:16:31.72,0:16:34.09,Default,,0000,0000,0000,,{\i1}Goodbye, Akito.{\i0}
+Dialogue: 0,0:16:41.64,0:16:43.23,Default,,0000,0000,0000,,{\i1}I'm sorry!{\i0}
+Dialogue: 0,0:16:43.23,0:16:46.31,Default,,0000,0000,0000,,{\i1}Thank you for always being there for me!{\i0}
+Dialogue: 0,0:16:49.78,0:16:50.78,Default,,0000,0000,0000,,{\i1}Goodbye!{\i0}
+Dialogue: 0,0:17:09.09,0:17:10.38,Default,,0000,0000,0000,,I guess so.
+Dialogue: 0,0:17:20.22,0:17:21.72,Default,,0000,0000,0000,,{\an4\pos(349,178)}Rurihime\NYamada\NAkane\NLovesMeat\NMatcha pudding\NRuriSabu
+Dialogue: 0,0:17:26.48,0:17:27.44,Default,,0000,0000,0000,,Did it go down?
+Dialogue: 0,0:17:28.36,0:17:30.11,Default,,0000,0000,0000,,I think it did.
+Dialogue: 0,0:17:29.86,0:17:32.11,Default,,0000,0000,0000,,{\an4}THOUGH I DON'T KNOW\NWHEN IT PEAKED
+Dialogue: 0,0:17:30.94,0:17:34.32,Default,,0000,0000,0000,,Can I eat that yogurt\Nyou bought?
+Dialogue: 0,0:17:34.32,0:17:35.24,Default,,0000,0000,0000,,Go ahead.
+Dialogue: 0,0:17:38.74,0:17:45.62,Default,,0000,0000,0000,,{\an9}MUNCH MUNCH\NSNIFF SNIFF...
+Dialogue: 0,0:17:38.74,0:17:45.62,Default,,0000,0000,0000,,{\an8}MUNCH\NSNIFF SNIFF\NSOB
+Dialogue: 0,0:17:40.83,0:17:42.70,Default,,0000,0000,0000,,It's so good,\Nit brings tears to your eyes?
+Dialogue: 0,0:17:42.70,0:17:44.79,Default,,0000,0000,0000,,It kills to swallow.
+Dialogue: 0,0:17:44.79,0:17:45.62,Default,,0000,0000,0000,,Oh.
+Dialogue: 0,0:17:47.83,0:17:51.46,Default,,0000,0000,0000,,{\i1}If it was anyone other than Yamada\Nsitting there...{\i0}
+Dialogue: 0,0:17:52.09,0:17:53.84,Default,,0000,0000,0000,,{\i1}I would have panicked for sure.{\i0}
+Dialogue: 0,0:17:53.01,0:17:54.38,Default,,0000,0000,0000,,{\an8}SLEEPY
+Dialogue: 0,0:17:54.38,0:18:00.72,Default,,0000,0000,0000,,{\an8}I CAN SEE HIS ANGEL WINGS...
+Dialogue: 0,0:17:54.92,0:17:59.60,Default,,0000,0000,0000,,{\i1}What is this vibe he's giving off\Nthat makes me feel safe and secure?{\i0}
+Dialogue: 0,0:18:01.93,0:18:05.06,Default,,0000,0000,0000,,{\i1}Well, it must have been an ordeal for him.{\i0}
+Dialogue: 0,0:18:05.56,0:18:07.69,Default,,0000,0000,0000,,{\i1}He's uncomfortable around women as it is.{\i0}
+Dialogue: 0,0:18:09.19,0:18:10.31,Default,,0000,0000,0000,,Thanks for the yogurt!
+Dialogue: 0,0:18:10.44,0:18:12.86,Default,,0000,0000,0000,,Could you put this over there, please?
+Dialogue: 0,0:18:12.86,0:18:13.73,Default,,0000,0000,0000,,Sure.
+Dialogue: 0,0:18:15.57,0:18:16.40,Default,,0000,0000,0000,,Oh...
+Dialogue: 0,0:18:17.61,0:18:18.61,Default,,0000,0000,0000,,crap.
+Dialogue: 0,0:18:18.61,0:18:19.49,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:18:19.49,0:18:20.41,Default,,0000,0000,0000,,Oh.
+Dialogue: 0,0:18:20.41,0:18:21.24,Default,,0000,0000,0000,,Oh?
+Dialogue: 0,0:18:21.58,0:18:23.62,Default,,0000,0000,0000,,- M-My leg!\N- Huh?
+Dialogue: 0,0:18:23.62,0:18:25.41,Default,,0000,0000,0000,,I'm getting a cramp.
+Dialogue: 0,0:18:25.41,0:18:27.37,Default,,0000,0000,0000,,Cramp! Ouch! Ouch!
+Dialogue: 0,0:18:27.37,0:18:28.29,Default,,0000,0000,0000,,Stretch your leg out.
+Dialogue: 0,0:18:28.29,0:18:30.17,Default,,0000,0000,0000,,Ow!
+Dialogue: 0,0:18:31.09,0:18:32.25,Default,,0000,0000,0000,,You've got to stretch it.
+Dialogue: 0,0:18:33.75,0:18:35.26,Default,,0000,0000,0000,,{\an8}FAINTING IN AGONY
+Dialogue: 0,0:18:36.63,0:18:37.76,Default,,0000,0000,0000,,{\i1}Jeez.{\i0}
+Dialogue: 0,0:18:38.18,0:18:39.01,Default,,0000,0000,0000,,Akane...
+Dialogue: 0,0:18:43.26,0:18:45.39,Default,,0000,0000,0000,,give me your leg.
+Dialogue: 0,0:18:45.56,0:18:47.43,Default,,0000,0000,0000,,Ow!
+Dialogue: 0,0:18:47.43,0:18:49.35,Default,,0000,0000,0000,,Can't take it! Ouch!
+Dialogue: 0,0:18:49.35,0:18:50.40,Default,,0000,0000,0000,,Ow!
+Dialogue: 0,0:18:50.40,0:18:52.40,Default,,0000,0000,0000,,It hurts! Please don't touch me!
+Dialogue: 0,0:18:52.77,0:18:54.15,Default,,0000,0000,0000,,Quiet.
+Dialogue: 0,0:18:54.15,0:18:55.41,Default,,0000,0000,0000,,No!
+Dialogue: 0,0:18:56.28,0:18:57.24,Default,,0000,0000,0000,,- Be strong.\N- Ow! Ow!
+Dialogue: 0,0:18:57.03,0:18:58.86,Default,,0000,0000,0000,,{\an9}TWIST
+Dialogue: 0,0:18:57.24,0:19:01.37,Default,,0000,0000,0000,,It hurts! It hurts! It hurts! Ouch.
+Dialogue: 0,0:19:07.08,0:19:08.75,Default,,0000,0000,0000,,It's going away.
+Dialogue: 0,0:19:09.62,0:19:10.46,Default,,0000,0000,0000,,Right?
+Dialogue: 0,0:19:12.79,0:19:14.59,Default,,0000,0000,0000,,I thought I was going to die.
+Dialogue: 0,0:19:14.59,0:19:16.09,Default,,0000,0000,0000,,You're so dramatic.
+Dialogue: 0,0:19:17.84,0:19:20.13,Default,,0000,0000,0000,,I'm telling you, it was killing me.
+Dialogue: 0,0:19:27.06,0:19:27.89,Default,,0000,0000,0000,,{\i1}Huh?{\i0}
+Dialogue: 0,0:19:28.35,0:19:33.15,Default,,0000,0000,0000,,{\i1}Seems like... he's totally looking at me.{\i0}
+Dialogue: 0,0:19:34.57,0:19:39.15,Default,,0000,0000,0000,,{\i1}Wait, why do I feel so...{\i0}
+Dialogue: 0,0:19:41.53,0:19:44.87,Default,,0000,0000,0000,,{\i1}relaxed and safe with this person?{\i0}
+Dialogue: 0,0:19:46.70,0:19:47.54,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:50.04,0:19:50.79,Default,,0000,0000,0000,,{\an8}I PICKED UP THE SPOON YOU DROPPED
+Dialogue: 0,0:19:50.79,0:19:51.54,Default,,0000,0000,0000,,{\an9}SHE HIT HER HEAD
+Dialogue: 0,0:19:50.79,0:19:51.54,Default,,0000,0000,0000,,{\an7}THROB THROB
+Dialogue: 0,0:19:52.83,0:19:54.42,Default,,0000,0000,0000,,What? I didn't move away, all right?
+Dialogue: 0,0:19:56.96,0:19:58.01,Default,,0000,0000,0000,,Oh.
+Dialogue: 0,0:19:58.51,0:20:00.47,Default,,0000,0000,0000,,What? Why are you laughing?
+Dialogue: 0,0:20:02.34,0:20:03.47,Default,,0000,0000,0000,,No reason.
+Dialogue: 0,0:20:04.97,0:20:06.35,Default,,0000,0000,0000,,Why are you laughing?
+Dialogue: 0,0:20:06.35,0:20:08.93,Default,,0000,0000,0000,,It's not what you think!\NIt's not, all right?
+Dialogue: 0,0:21:38.94,0:21:40.98,Default,,0000,0000,0000,,It's not, all right?
+Dialogue: 0,0:21:43.74,0:21:45.74,Default,,0000,0000,0000,,{\an8}COLD COMPRESS\NCOLD PACK
+Dialogue: 0,0:21:44.28,0:21:45.74,Default,,0000,0000,0000,,Okay, I'm leaving now.
+Dialogue: 0,0:21:46.03,0:21:47.87,Default,,0000,0000,0000,,You're going to school after not sleeping?
+Dialogue: 0,0:21:48.28,0:21:50.08,Default,,0000,0000,0000,,Yes. I'm used to it.
+Dialogue: 0,0:21:50.58,0:21:55.04,Default,,0000,0000,0000,,I really am sorry. If you\Nstart feeling sick, let me know, okay?
+Dialogue: 0,0:21:55.04,0:22:00.92,Default,,0000,0000,0000,,{\an4}HEARD ABOUT IT ALL\NAFTER HER HEAD\NCLEARED
+Dialogue: 0,0:21:55.75,0:21:58.46,Default,,0000,0000,0000,,{\an8}And thanks for everything you did,\Nlike the hospital.
+Dialogue: 0,0:21:58.29,0:22:00.92,Default,,0000,0000,0000,,{\an3}TAKING ME THERE\NPAYING FOR ME
+Dialogue: 0,0:21:59.04,0:22:00.92,Default,,0000,0000,0000,,{\an8}I'll thank you properly\Nanother time.
+Dialogue: 0,0:22:02.25,0:22:05.42,Default,,0000,0000,0000,,I didn't really do much,\Nso please don't worry about it.
+Dialogue: 0,0:22:06.38,0:22:08.18,Default,,0000,0000,0000,,They said to wait and see for a day,
+Dialogue: 0,0:22:08.18,0:22:11.60,Default,,0000,0000,0000,,then come get looked at again\Nduring the day,
+Dialogue: 0,0:22:11.60,0:22:13.10,Default,,0000,0000,0000,,so please be sure to do that.
+Dialogue: 0,0:22:13.60,0:22:15.77,Default,,0000,0000,0000,,Sure. Don't worry.
+Dialogue: 0,0:22:15.31,0:22:16.69,Default,,0000,0000,0000,,{\an8}IT WAS THE ENDO CLINIC, RIGHT
+Dialogue: 0,0:22:17.31,0:22:20.69,Default,,0000,0000,0000,,Seems like they can't do\Nthose really detailed tests.
+Dialogue: 0,0:22:21.65,0:22:24.69,Default,,0000,0000,0000,,Well, since you did get\Na lot better after the I.V.,
+Dialogue: 0,0:22:24.69,0:22:26.20,Default,,0000,0000,0000,,I guess they just want to be sure.
+Dialogue: 0,0:22:30.16,0:22:31.58,Default,,0000,0000,0000,,All right, thanks for having me.
+Dialogue: 0,0:22:33.83,0:22:36.58,Default,,0000,0000,0000,,Sorry. I didn't realize\Nyou were standing right there.
+Dialogue: 0,0:22:37.08,0:22:40.25,Default,,0000,0000,0000,,Hey, sorry! I got too close.
+Dialogue: 0,0:22:41.13,0:22:42.38,Default,,0000,0000,0000,,{\i1}It's like...{\i0}
+Dialogue: 0,0:22:43.13,0:22:45.59,Default,,0000,0000,0000,,{\i1}my body's getting drawn\Ntowards him of its own accord.{\i0}
+Dialogue: 0,0:22:51.35,0:22:52.64,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:22:53.22,0:22:56.52,Default,,0000,0000,0000,,Akane, I have to go.
+Dialogue: 0,0:22:57.35,0:22:59.69,Default,,0000,0000,0000,,Huh? What?
+Dialogue: 0,0:22:59.90,0:23:02.61,Default,,0000,0000,0000,,S-S-Sorry! It's not what you think!\NPlease go!
+Dialogue: 0,0:23:02.61,0:23:03.44,Default,,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:23:03.44,0:23:04.94,Default,,0000,0000,0000,,Yes! I'm fine! So please go!
+Dialogue: 0,0:23:03.57,0:23:04.94,Default,,0000,0000,0000,,{\an4}ARE YOU LONELY?
+Dialogue: 0,0:23:04.94,0:23:06.94,Default,,0000,0000,0000,,Hey, I know!\NWhen I'm done at the hospital,
+Dialogue: 0,0:23:06.94,0:23:09.53,Default,,0000,0000,0000,,should I let you know how it went?\NI'm sure it's just a cold—
+Dialogue: 0,0:23:09.53,0:23:10.53,Default,,0000,0000,0000,,- Huh?\N- Huh?
+Dialogue: 0,0:23:10.53,0:23:12.49,Default,,0000,0000,0000,,Oh, sorry,\Nof course you're not interested!
+Dialogue: 0,0:23:12.49,0:23:14.41,Default,,0000,0000,0000,,- Huh?\N- I-I-I just thought that I might have
+Dialogue: 0,0:23:14.41,0:23:16.00,Default,,0000,0000,0000,,- given my cold to you!\N- Oh, right.
+Dialogue: 0,0:23:16.00,0:23:19.50,Default,,0000,0000,0000,,I just thought that maybe\Nyou were worried, that's all!
+Dialogue: 0,0:23:21.25,0:23:23.00,Default,,0000,0000,0000,,Then... please let me know.
+Dialogue: 0,0:23:23.00,0:23:23.84,Default,,0000,0000,0000,,Okay!
+Dialogue: 0,0:23:28.34,0:23:29.26,Default,,0000,0000,0000,,Take care.
+
+ 

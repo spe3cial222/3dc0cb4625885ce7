@@ -1,0 +1,344 @@
+[Script Info]
+Title: हिन्द
+Original Script: cr_hi  [http://www.crunchyroll.com/user/cr_hi]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 960
+PlayResY: 540
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: My Love Story With Yamada-kun,ArialMT,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0020,0020,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.27,0:00:02.73,My Love Story With Yamada-kun,,0000,0000,0000,,अकाने, क्या तुम मुझे सुन सकती हो?
+Dialogue: 0,0:00:05.06,0:00:06.44,My Love Story With Yamada-kun,,0000,0000,0000,,मैं तुम्हें उठा रहा हूँ, ठीक है?
+Dialogue: 0,0:01:51.13,0:01:51.96,My Love Story With Yamada-kun,,0000,0000,0000,,क्या उसने फ़ोन उठाया?
+Dialogue: 0,0:01:53.46,0:01:57.22,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}एपिसोड 10: किसी दिन मुझे\Nपक्का ठेस पहुँचेगी\N- नहीं।
+Dialogue: 0,0:01:58.18,0:02:00.55,My Love Story With Yamada-kun,,0000,0000,0000,,शायद उसका ट्यूशन सत्र\Nज़्यादा समय चलने वाला होगा।
+Dialogue: 0,0:02:01.39,0:02:05.22,My Love Story With Yamada-kun,,0000,0000,0000,,फिर भी, वह ऐसा नहीं है\Nकि हमें बताए नहीं।
+Dialogue: 0,0:02:05.22,0:02:07.18,My Love Story With Yamada-kun,,0000,0000,0000,,कौन जाने? शायद वह कोई लड़की के साथ बाहर हो।
+Dialogue: 0,0:02:07.69,0:02:10.60,My Love Story With Yamada-kun,,0000,0000,0000,,मेरा मतलब है, उस दिन उसे जो कॉल\Nआयी थी वह काफ़ी संदिग्ध था, नहीं?
+Dialogue: 0,0:02:12.06,0:02:13.94,My Love Story With Yamada-kun,,0000,0000,0000,,यामादा उस तरह का कैरक्टर नहीं है।
+Dialogue: 0,0:02:14.44,0:02:16.36,My Love Story With Yamada-kun,,0000,0000,0000,,तुम उसे नहीं जानती हो, प्रेज़।
+Dialogue: 0,0:02:17.11,0:02:21.87,My Love Story With Yamada-kun,,0000,0000,0000,,तुम्हें पूरा ध्यान देना होगा, वरना उसे\Nकिसी अनजान लड़की के कारण खो दोगी।
+Dialogue: 0,0:02:27.58,0:02:28.71,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे पता है।
+Dialogue: 0,0:02:31.63,0:02:32.75,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे पता है...
+Dialogue: 0,0:02:33.13,0:02:34.46,My Love Story With Yamada-kun,,0000,0000,0000,,इसलिए मुझ पर इस तरह दबाव मत बनाओ।
+Dialogue: 0,0:02:38.05,0:02:42.39,My Love Story With Yamada-kun,,0000,0000,0000,,अगर यह तुम्हें अंदर से दुखी कर रहा है,\Nतो तुम उसे बता भी सकती हो।
+Dialogue: 0,0:02:43.10,0:02:45.31,My Love Story With Yamada-kun,,0000,0000,0000,,ऐसा क्या है जो तुम्हें रोक रहा है?
+Dialogue: 0,0:02:48.06,0:02:50.23,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}जल्द ही उसकी किसी से मुलाकात होगी।{\i0}
+Dialogue: 0,0:02:51.60,0:02:52.94,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मुझे ऐसा लग रहा है कि वह मिलेगा।{\i0}
+Dialogue: 0,0:02:57.78,0:03:00.24,My Love Story With Yamada-kun,,0000,0000,0000,,यामादा, क्या तुम GOS:E के बारे में जानते हो?
+Dialogue: 0,0:03:00.24,0:03:03.45,My Love Story With Yamada-kun,,0000,0000,0000,,यह एक FPS गेम है। तुम वह खेलते हो, है ना?
+Dialogue: 0,0:03:03.66,0:03:07.41,My Love Story With Yamada-kun,,0000,0000,0000,,कल रात करीब 22:00 बजे,\Nतुमने मेरे साथ खेल रहे थे। तुम्हें याद है?
+Dialogue: 0,0:03:10.12,0:03:11.83,My Love Story With Yamada-kun,,0000,0000,0000,,मैं क्लास D की सुबाकी युकारी हूँ।
+Dialogue: 0,0:03:12.28,0:03:15.54,My Love Story With Yamada-kun,,0000,0000,0000,,मैंने YT03 नाम से तुमसे लड़ाई की थी।
+Dialogue: 0,0:03:15.71,0:03:17.84,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे तुम्हारे अकाउंट से SNS मिला\N- और अगर तुम्हें दिक्कत न हो तो\Nमैं तुम्हें खेलते देखना चाहती हूँ।
+Dialogue: 0,0:03:17.84,0:03:21.34,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे वह बिल्कुल याद नहीं है...\N- और अगर तुम्हें दिक्कत न हो तो\Nमैं तुम्हें खेलते देखना चाहती हूँ।
+Dialogue: 0,0:03:22.01,0:03:22.84,My Love Story With Yamada-kun,,0000,0000,0000,,क्यों?
+Dialogue: 0,0:03:23.30,0:03:25.26,My Love Story With Yamada-kun,,0000,0000,0000,,मेरे कुछ अपने कारण हैं, इसी लिए।
+Dialogue: 0,0:03:26.43,0:03:28.43,My Love Story With Yamada-kun,,0000,0000,0000,,उसे लगता है कि तुमने चिट किया है!
+Dialogue: 0,0:03:34.19,0:03:36.11,My Love Story With Yamada-kun,,0000,0000,0000,,एक बार देखने के बाद,\Nप्लीज़ चली जाना, ठीक है?
+Dialogue: 0,0:03:36.11,0:03:36.94,My Love Story With Yamada-kun,,0000,0000,0000,,बिल्कुल।
+Dialogue: 0,0:03:36.94,0:03:39.90,My Love Story With Yamada-kun,,0000,0000,0000,,सुबाकी, बाद में मेरा शानदार\Nगेमप्ले भी देखना!
+Dialogue: 0,0:04:03.93,0:04:06.43,My Love Story With Yamada-kun,,0000,0000,0000,,सच तो यह है कि मुझे थोड़ा शक था।
+Dialogue: 0,0:04:06.97,0:04:09.72,My Love Story With Yamada-kun,,0000,0000,0000,,मैंने सोचा नहीं था कि कोई इस तरह\Nखेल सकता है, स्किल से बिलकुल नहीं।
+Dialogue: 0,0:04:14.31,0:04:17.86,My Love Story With Yamada-kun,,0000,0000,0000,,माफ़ करना। वह मेरी नासमझी थी।
+Dialogue: 0,0:04:18.36,0:04:20.07,My Love Story With Yamada-kun,,0000,0000,0000,,लगता है लोगों के पास स्किल है।
+Dialogue: 0,0:04:21.24,0:04:22.99,My Love Story With Yamada-kun,,0000,0000,0000,,तुम पेशेवर रूप से क्यों नहीं खेलते?
+Dialogue: 0,0:04:31.29,0:04:33.66,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}जैसे मैं तुमसे मिली...{\i0}
+Dialogue: 0,0:04:38.84,0:04:39.92,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मैं जानती हूँ कि एक दिन...{\i0}
+Dialogue: 0,0:04:43.01,0:04:44.18,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}तुम भी किसी से मिलोगे।{\i0}
+Dialogue: 0,0:05:01.03,0:05:05.49,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}किसी आकर्षक दिखने वाले व्यक्ति\Nके लिए, वह शांत और गैरमिलनसार है।{\i0}
+Dialogue: 0,0:05:06.53,0:05:10.53,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}साफ़-साफ़ बोलने वाले किसी व्यक्ति\Nके लिए, वह सच में बहुत विचारशील है।{\i0}
+Dialogue: 0,0:05:11.54,0:05:14.71,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}उसका कोई भी अच्छा दोस्त यह जानता है।{\i0}
+Dialogue: 0,0:05:15.96,0:05:16.92,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}साथ ही साथ...{\i0}
+Dialogue: 0,0:05:17.83,0:05:22.21,My Love Story With Yamada-kun,,0000,0000,0000,,यामादा, जब हमने पिछले हफ्ते\Nसमिति में एक साथ काम किया,
+Dialogue: 0,0:05:22.21,0:05:26.18,My Love Story With Yamada-kun,,0000,0000,0000,,तब तुमने मेरी बहुत मदद की, इसलिए...
+Dialogue: 0,0:05:26.55,0:05:28.68,My Love Story With Yamada-kun,,0000,0000,0000,,हह? क्या मैं तुम्हें जनता हूँ?
+Dialogue: 0,0:05:29.72,0:05:32.14,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}...यह सच है कि तुम\Nथोड़े बेरहम भी हो सकते हो।{\i0}
+Dialogue: 0,0:05:33.18,0:05:34.73,My Love Story With Yamada-kun,,0000,0000,0000,,अरे, तुमने सुना?
+Dialogue: 0,0:05:34.73,0:05:38.31,My Love Story With Yamada-kun,,0000,0000,0000,,क्लास D की मिस शिराइशी ने आखिर अपनी\Nभावनाओं को यामादा के सामने कबूल किया!
+Dialogue: 0,0:05:38.31,0:05:39.27,My Love Story With Yamada-kun,,0000,0000,0000,,सच?
+Dialogue: 0,0:05:39.27,0:05:41.07,My Love Story With Yamada-kun,,0000,0000,0000,,पर बेशक उसने मना कर दिया।
+Dialogue: 0,0:05:41.07,0:05:44.57,My Love Story With Yamada-kun,,0000,0000,0000,,नामुमकिन। अगर मिस शिराइशी को उसने\Nमना कर दिया, तो और कौन उसे जीत सकता है?
+Dialogue: 0,0:05:44.57,0:05:45.99,My Love Story With Yamada-kun,,0000,0000,0000,,शायद उसे लड़कियों में दिलचस्पी ही नहीं?
+Dialogue: 0,0:05:45.99,0:05:46.82,My Love Story With Yamada-kun,,0000,0000,0000,,सच्ची?
+Dialogue: 0,0:05:46.82,0:05:49.57,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}वे उसके बारे में ऐसे बातें कर रही हैं\Nजैसे कोई गुल-गपाड़ा हो...\N- चलो भी! ऐसा नहीं हो सकता!
+Dialogue: 0,0:05:49.82,0:05:54.20,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}मुझे उसके लिए दुःख होता है।\Nक्लास जर्नल\Nदूसरा सेमेस्टर
+Dialogue: 0,0:05:54.20,0:05:56.75,My Love Story With Yamada-kun,,0000,0000,0000,,दिन की ड्यूटी\N- हम दूसरे साल में हैं, और अभी भी\Nतुम्हारी कोई गर्लफ्रेंड नहीं है।
+Dialogue: 0,0:05:57.87,0:05:59.83,My Love Story With Yamada-kun,,0000,0000,0000,,दिन की ड्यूटी\N- अगर तुम जैसा कोई मशहूर सिंगल रहेगा,
+Dialogue: 0,0:05:59.92,0:06:01.50,My Love Story With Yamada-kun,,0000,0000,0000,,तो इससे ये सभी झूठी अफवाहें बंद होगी।
+Dialogue: 0,0:06:02.84,0:06:07.26,My Love Story With Yamada-kun,,0000,0000,0000,,ऊब गया है\N- मेरे लिए यह क्यों मायने रखेगा,\Nकि लोग क्या कहते हैं?
+Dialogue: 0,0:06:07.76,0:06:10.85,My Love Story With Yamada-kun,,0000,0000,0000,,वैसे, मैं समझती हूँ, लेकिन लोग तुम्हारे\Nबारे में तरह-तरह की बातें कर रहे हैं,
+Dialogue: 0,0:06:10.85,0:06:12.10,My Love Story With Yamada-kun,,0000,0000,0000,,और मुझे बुरा लग रहा है।
+Dialogue: 0,0:06:12.10,0:06:16.10,My Love Story With Yamada-kun,,0000,0000,0000,,मि. ओकामोतो ने फिर से सफाई छोड़ दी\N- तुम्हारी कोई पसंद है?\N- बिल्कुल नहीं।
+Dialogue: 0,0:06:16.52,0:06:18.64,My Love Story With Yamada-kun,,0000,0000,0000,,तुमने कुछ सोचा ही होगा।\Nयहाँ तक ​​कि तुम...
+Dialogue: 0,0:06:18.64,0:06:19.56,My Love Story With Yamada-kun,,0000,0000,0000,,नहीं सोचा।
+Dialogue: 0,0:06:20.27,0:06:22.06,My Love Story With Yamada-kun,,0000,0000,0000,,फिर तुम्हारा पहला प्यार?
+Dialogue: 0,0:06:22.06,0:06:23.15,My Love Story With Yamada-kun,,0000,0000,0000,,मेरा मतलब, वह...
+Dialogue: 0,0:06:26.07,0:06:26.94,My Love Story With Yamada-kun,,0000,0000,0000,,मेरा कोई प्यार नहीं है।
+Dialogue: 0,0:06:28.03,0:06:29.11,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}उसने आह भरी।{\i0}
+Dialogue: 0,0:06:31.62,0:06:33.62,My Love Story With Yamada-kun,,0000,0000,0000,,- माफ़ करना।\N- नहीं, नहीं, मुझे माफ़ करना।
+Dialogue: 0,0:06:33.62,0:06:35.20,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे तुम्हें परेशान नहीं करना चाहिए था।
+Dialogue: 0,0:06:36.95,0:06:39.71,My Love Story With Yamada-kun,,0000,0000,0000,,शर्मिंदा...\N- {\i1}पछतावा।{\i0}
+Dialogue: 0,0:06:40.21,0:06:41.21,My Love Story With Yamada-kun,,0000,0000,0000,,उम...
+Dialogue: 0,0:06:42.21,0:06:45.46,My Love Story With Yamada-kun,,0000,0000,0000,,उम... उम...
+Dialogue: 0,0:06:46.21,0:06:47.97,My Love Story With Yamada-kun,,0000,0000,0000,,निराशा\N- अब जब ज़िक्र किया है तो...
+Dialogue: 0,0:06:48.92,0:06:52.55,My Love Story With Yamada-kun,,0000,0000,0000,,सालों पहले एक लड़की थी\Nजो मुझे पसंद करती थी।
+Dialogue: 0,0:06:53.35,0:06:56.10,My Love Story With Yamada-kun,,0000,0000,0000,,और सभी उसे पागलों की तरह तंग करते थे...
+Dialogue: 0,0:06:56.39,0:06:57.22,My Love Story With Yamada-kun,,0000,0000,0000,,तंग करते थे?\N- क्या?
+Dialogue: 0,0:06:57.39,0:07:00.06,My Love Story With Yamada-kun,,0000,0000,0000,,...इसलिए उसने स्कूल आना बंद कर दिया।
+Dialogue: 0,0:07:05.32,0:07:09.28,My Love Story With Yamada-kun,,0000,0000,0000,,चूँकि मैं पास में ही रहता था, तो हमारी टीचर\Nमुझे हैंडआउट्स देकर उसके घर भेजती थीं।
+Dialogue: 0,0:07:09.82,0:07:11.45,My Love Story With Yamada-kun,,0000,0000,0000,,और इस तरह हम दोस्त बन गए।
+Dialogue: 0,0:07:12.57,0:07:15.66,My Love Story With Yamada-kun,,0000,0000,0000,,लेकिन जब वह स्कूल आयी,
+Dialogue: 0,0:07:15.66,0:07:17.79,My Love Story With Yamada-kun,,0000,0000,0000,,तो ऐसा लगा जैसे\Nमेरे बगैर वह वहाँ का हिस्सा नहीं थी।
+Dialogue: 0,0:07:19.62,0:07:22.33,My Love Story With Yamada-kun,,0000,0000,0000,,इसलिए मैंने जितना हो सके\Nउसके साथ रहने की कोशिश की।
+Dialogue: 0,0:07:24.59,0:07:28.42,My Love Story With Yamada-kun,,0000,0000,0000,,फिर तुम्हें भी वो लड़की पसंद आयी, यामादा।
+Dialogue: 0,0:07:31.30,0:07:32.64,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अकितो...{\i0}
+Dialogue: 0,0:07:33.51,0:07:36.76,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}चलो, बड़े होने के बाद भी\Nहम हमेशा साथ रहें।{\i0}
+Dialogue: 0,0:07:37.39,0:07:39.64,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मैं तुमसे ऐसा वादा नहीं कर सकता।{\i0}
+Dialogue: 0,0:07:41.73,0:07:45.27,My Love Story With Yamada-kun,,0000,0000,0000,,मैंने वह सब केवल इसलिए किया क्योंकि\Nहमारी टीचर ने मुझे ऐसा करने को कहा था।
+Dialogue: 0,0:07:45.27,0:07:46.77,My Love Story With Yamada-kun,,0000,0000,0000,,बस इसकी इतनी ही कहानी थी।
+Dialogue: 0,0:07:52.07,0:07:55.03,My Love Story With Yamada-kun,,0000,0000,0000,,तंग करना कभी बंद नहीं हुआ,\Nइसलिए उसने ट्रांसफर कर लिया।
+Dialogue: 0,0:07:57.66,0:08:00.62,My Love Story With Yamada-kun,,0000,0000,0000,,लेकिन कभी-कभी मुझे उसकी याद आती है।
+Dialogue: 0,0:08:04.38,0:08:08.09,My Love Story With Yamada-kun,,0000,0000,0000,,पिछली बार जब हमने बात की थी\Nतो मैंने उसे बहुत जोर से रुलाया था।
+Dialogue: 0,0:08:09.38,0:08:13.68,My Love Story With Yamada-kun,,0000,0000,0000,,और कभी-कभी सोचता हूँ\Nकि क्या ऐसा कहना सही होता।
+Dialogue: 0,0:08:17.01,0:08:18.51,My Love Story With Yamada-kun,,0000,0000,0000,,लेकिन मुझे इसका जवाब कभी नहीं मिला।
+Dialogue: 0,0:08:20.43,0:08:23.81,My Love Story With Yamada-kun,,0000,0000,0000,,और यह सब एक दर्द सा लगने लगा।
+Dialogue: 0,0:08:26.06,0:08:29.94,My Love Story With Yamada-kun,,0000,0000,0000,,इसलिए तब से मैं कभी भी\Nलड़कियों के साथ सहज नहीं रहा।
+Dialogue: 0,0:08:35.07,0:08:36.49,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अच्छा ऐसा है।{\i0}
+Dialogue: 0,0:08:36.49,0:08:40.08,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}तो इस आदमी को खुद\Nमें ज्यादा दिलचस्पी नहीं है।{\i0}
+Dialogue: 0,0:08:41.75,0:08:45.79,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}इसलिए वो उसकी परवाह करने\Nवाले लोगों को ज़्यादा नहीं मिलता है।{\i0}
+Dialogue: 0,0:08:46.88,0:08:50.25,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}और वह जानबूझकर\Nउनसे नजरें फेर रहा है।{\i0}
+Dialogue: 0,0:08:52.55,0:08:54.76,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}क्या उसने कहा कि उसे दर्द हुआ? डरावना!{\i0}
+Dialogue: 0,0:08:55.26,0:08:59.18,My Love Story With Yamada-kun,,0000,0000,0000,,दिन की ड्यूटी\N- {\i1}मेरे लिए इस आदमी के\Nप्यार में नहीं पड़ना ही बेहतर होगा।{\i0}
+Dialogue: 0,0:09:00.81,0:09:03.89,My Love Story With Yamada-kun,,0000,0000,0000,,दिन की ड्यूटी\N- {\i1}अगर मुझे कभी किसी\Nऐसे बेरहम से प्यार हो जाए, तो...{\i0}
+Dialogue: 0,0:09:04.81,0:09:06.40,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}किसी दिन मुझे पक्का ठेस पहुँचेगी।{\i0}
+Dialogue: 0,0:09:07.35,0:09:08.44,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मैं ऐसा नहीं चाहती।{\i0}
+Dialogue: 0,0:09:09.61,0:09:12.61,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}ठंडा सेक
+Dialogue: 0,0:09:12.61,0:09:16.86,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}हांफना हांफना\N- डिलीवरी। डिलीवरी...
+Dialogue: 0,0:09:16.86,0:09:17.70,My Love Story With Yamada-kun,,0000,0000,0000,,अकाने?
+Dialogue: 0,0:09:18.03,0:09:19.16,My Love Story With Yamada-kun,,0000,0000,0000,,क्या तुम थोड़ा पानी पिओगी?
+Dialogue: 0,0:09:21.16,0:09:22.45,My Love Story With Yamada-kun,,0000,0000,0000,,मैं नहीं पी सकती। नहीं पी...
+Dialogue: 0,0:09:22.91,0:09:25.33,My Love Story With Yamada-kun,,0000,0000,0000,,नहीं पी सको फिर भी थोड़ा पी लो।
+Dialogue: 0,0:09:27.96,0:09:30.09,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}उबकना\Nअच्छा, तो वह नहीं पी...
+Dialogue: 0,0:09:37.34,0:09:38.97,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}उसका चेहरा गरम हो रहा है।{\i0}
+Dialogue: 0,0:09:40.47,0:09:42.97,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}उसे सच में बुरा बुखार है, नहीं?{\i0}
+Dialogue: 0,0:09:44.89,0:09:47.85,My Love Story With Yamada-kun,,0000,0000,0000,,ठ-ठंड।
+Dialogue: 0,0:09:58.70,0:10:00.16,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मुझे बहुत बुरा लगता है।{\i0}
+Dialogue: 0,0:10:00.53,0:10:03.16,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मैं बहुत गर्म हूँ। मुझे ठंड लग रही है।{\i0}
+Dialogue: 0,0:10:07.12,0:10:08.50,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}क्या चल रहा है?{\i0}
+Dialogue: 0,0:10:09.17,0:10:12.38,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मेरी आँखों के पीछे, मेरा सिर घूम रहा है।{\i0}
+Dialogue: 0,0:10:15.21,0:10:20.55,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अभी मुझे क्या हो रहा है?{\i0}
+Dialogue: 0,0:10:22.39,0:10:24.60,My Love Story With Yamada-kun,,0000,0000,0000,,अकाने? अकाने?
+Dialogue: 0,0:10:25.52,0:10:26.39,My Love Story With Yamada-kun,,0000,0000,0000,,अकाने?
+Dialogue: 0,0:10:29.35,0:10:31.48,My Love Story With Yamada-kun,,0000,0000,0000,,तुम्हारा स्वास्थ्य बीमा कार्ड कहाँ है?
+Dialogue: 0,0:10:32.27,0:10:34.48,My Love Story With Yamada-kun,,0000,0000,0000,,स्वास्थ्य बी...
+Dialogue: 0,0:10:34.98,0:10:36.19,My Love Story With Yamada-kun,,0000,0000,0000,,स्वास्थ्य बीमा कार्ड।
+Dialogue: 0,0:10:36.19,0:10:39.36,My Love Story With Yamada-kun,,0000,0000,0000,,मेरे...
+Dialogue: 0,0:10:39.95,0:10:41.53,My Love Story With Yamada-kun,,0000,0000,0000,,बैग में।
+Dialogue: 0,0:10:43.70,0:10:48.87,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अरे? कसम खा कर कह सकती हूँ\Nकि यामादा अभी यहाँ था।{\i0}
+Dialogue: 0,0:10:53.00,0:10:54.38,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}क्या मैं कल्पना कर रही हूँ?{\i0}
+Dialogue: 0,0:10:54.92,0:10:58.80,My Love Story With Yamada-kun,,0000,0000,0000,,शाम की आउट पेशेंट क्लिनिक\Nशाम 6 बजे - रात 10 बजे\N- मिस किनोशिता? क्या आप मुझे सुन सकती हैं?
+Dialogue: 0,0:10:59.13,0:11:00.84,My Love Story With Yamada-kun,,0000,0000,0000,,हाँ।
+Dialogue: 0,0:11:01.43,0:11:03.93,My Love Story With Yamada-kun,,0000,0000,0000,,- मैं अब आपको आई.वी. ड्रिप लगाने वाली हूँ।\N- {\i1}फिर भी, मुझे कहना होगा...{\i0}
+Dialogue: 0,0:11:03.93,0:11:06.47,My Love Story With Yamada-kun,,0000,0000,0000,,- मैं आपकी आस्तीन ऊपर कर देती हूँ।\N- {\i1}यहाँ यक़ीनन बहुत शोर है।{\i0}
+Dialogue: 0,0:11:13.15,0:11:17.53,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अरे? अभी कितने बजे हैं?{\i0}
+Dialogue: 0,0:11:18.24,0:11:21.91,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}तो, मैं उसके बाद सो गई थी?{\i0}
+Dialogue: 0,0:11:22.74,0:11:26.41,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मैं कभी स्टोर जा ही नहीं पायी।{\i0}
+Dialogue: 0,0:11:27.49,0:11:32.71,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}लेकिन लगता है कि थोड़ा अच्छा लग रहा है।{\i0}
+Dialogue: 0,0:11:45.39,0:11:46.47,My Love Story With Yamada-kun,,0000,0000,0000,,हह?
+Dialogue: 0,0:11:52.06,0:11:52.98,My Love Story With Yamada-kun,,0000,0000,0000,,क्यों?
+Dialogue: 0,0:11:54.77,0:11:55.94,My Love Story With Yamada-kun,,0000,0000,0000,,क्यों?
+Dialogue: 0,0:11:57.11,0:11:58.11,My Love Story With Yamada-kun,,0000,0000,0000,,क्यों?
+Dialogue: 0,0:12:05.03,0:12:06.12,My Love Story With Yamada-kun,,0000,0000,0000,,ठंड!
+Dialogue: 0,0:12:11.50,0:12:16.38,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}कमरे में ताजी हवा आने देना\N- {\an8}तुम यहाँ क्यों आए हो?
+Dialogue: 0,0:12:16.63,0:12:18.80,My Love Story With Yamada-kun,,0000,0000,0000,,ओह\N- ओह! मैं समझ गई! यह एक सपना है!
+Dialogue: 0,0:12:18.80,0:12:19.96,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे ठंड लग रही है।
+Dialogue: 0,0:12:20.71,0:12:24.39,My Love Story With Yamada-kun,,0000,0000,0000,,यह जोर की छींक है...\N- आहछू! आहछू! आहछू!
+Dialogue: 0,0:12:27.01,0:12:30.35,My Love Story With Yamada-kun,,0000,0000,0000,,तो अब तुम खड़ी हो सकती हो।\Nकैसा महसूस कर रही हो?
+Dialogue: 0,0:12:31.27,0:12:33.06,My Love Story With Yamada-kun,,0000,0000,0000,,हह? हैरान?
+Dialogue: 0,0:12:33.06,0:12:34.77,My Love Story With Yamada-kun,,0000,0000,0000,,मेरा मतलब उस तरह से नहीं है।
+Dialogue: 0,0:12:34.94,0:12:36.15,My Love Story With Yamada-kun,,0000,0000,0000,,रुको, तो यह एक सपना नहीं है?
+Dialogue: 0,0:12:36.15,0:12:38.32,My Love Story With Yamada-kun,,0000,0000,0000,,तीव्र सिरदर्द और चक्कर आना\N- तुम यहाँ क्यों आए हो?\Nअगर तुम्हें ये लग गई, तो बहुत बुरा होगा!
+Dialogue: 0,0:12:38.32,0:12:39.69,My Love Story With Yamada-kun,,0000,0000,0000,,तीव्र सिरदर्द और चक्कर आना\N- आउच।
+Dialogue: 0,0:12:39.69,0:12:43.03,My Love Story With Yamada-kun,,0000,0000,0000,,तीव्र सिरदर्द और चक्कर आना\N- मैं तुम्हें सब समझा दूँगा,\Nलेकिन अभी तुम्हें आराम करना चाहिए।
+Dialogue: 0,0:12:43.53,0:12:46.45,My Love Story With Yamada-kun,,0000,0000,0000,,तुम पानी भी नहीं पी सकती थी,\Nइसलिए तुम्हारी हालत बहुत खराब थी।
+Dialogue: 0,0:12:48.99,0:12:50.12,My Love Story With Yamada-kun,,0000,0000,0000,,ठीक है।
+Dialogue: 0,0:12:55.08,0:12:57.33,My Love Story With Yamada-kun,,0000,0000,0000,,तो कैसा महसूस कर रही हो?
+Dialogue: 0,0:12:58.92,0:13:02.13,My Love Story With Yamada-kun,,0000,0000,0000,,अब जब याद करती हूँ, तो जब मैं जगी,
+Dialogue: 0,0:13:02.13,0:13:05.09,My Love Story With Yamada-kun,,0000,0000,0000,,सोच रही हूँ कि क्यों...\N- मुझे लगा कि मुझे थोड़ा\Nअच्छा लगने लगा है।
+Dialogue: 0,0:13:06.34,0:13:07.76,My Love Story With Yamada-kun,,0000,0000,0000,,यह तो अच्छी बात है।
+Dialogue: 0,0:13:08.26,0:13:11.64,My Love Story With Yamada-kun,,0000,0000,0000,,जब मैं तुम्हारा हाल जाँचने के लिए आया,\Nतो तुम बाइक की रैक के पास गिर गई थी।
+Dialogue: 0,0:13:11.64,0:13:12.47,My Love Story With Yamada-kun,,0000,0000,0000,,क्या कहा?
+Dialogue: 0,0:13:13.31,0:13:18.56,My Love Story With Yamada-kun,,0000,0000,0000,,- {\i1}याद आया, मुझे लगा था कि मैंने यामादा\Nजैसे दिखने वाले किसी को देखा है।{\i0}\N- तो पहले मैं तुम्हें यहाँ ले आया।
+Dialogue: 0,0:13:19.06,0:13:22.40,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}इसका मतलब है कि सच में\Nयामादा ने ही मेरी मदद की थी।{\i0}
+Dialogue: 0,0:13:23.44,0:13:25.32,My Love Story With Yamada-kun,,0000,0000,0000,,पर तुम बहुत बीमार लग रही थी, तो...
+Dialogue: 0,0:13:26.11,0:13:29.74,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}क्या वह मेरा हाल इसलिए\Nपूछने आया क्योंकि उसे चिंता थी?{\i0}
+Dialogue: 0,0:13:31.04,0:13:36.87,My Love Story With Yamada-kun,,0000,0000,0000,,सहानुभूति...\N- {\i1}उसे खुद मेरी जुकाम हो सकती थी,\Nपर फिर भी वह मेरे साथ रहा?{\i0}
+Dialogue: 0,0:13:37.21,0:13:39.38,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}वह मुझ जैसे किसी से इतना...{\i0}\N- मुझे एक अस्पताल मिला जो रात में\Nखुला था, और तुम्हें वहाँ ले गया।
+Dialogue: 0,0:13:40.63,0:13:42.30,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अच्छा बर्ताव क्यों करेगा?{\i0}\N- मुझे एक अस्पताल मिला जो रात में\Nखुला था, और तुम्हें वहाँ ले गया।
+Dialogue: 0,0:13:46.05,0:13:46.88,My Love Story With Yamada-kun,,0000,0000,0000,,हह?
+Dialogue: 0,0:13:48.34,0:13:49.30,My Love Story With Yamada-kun,,0000,0000,0000,,मैं बहुत खुश हूँ!
+Dialogue: 0,0:13:49.80,0:13:51.51,My Love Story With Yamada-kun,,0000,0000,0000,,बहुत-बहुत धन्यवाद, यामादा!
+Dialogue: 0,0:13:52.52,0:13:54.64,My Love Story With Yamada-kun,,0000,0000,0000,,तुम्हें नहीं पता कि मैं अकेले\Nकितनी कमज़ोर हो गई थी!
+Dialogue: 0,0:13:55.48,0:13:57.35,My Love Story With Yamada-kun,,0000,0000,0000,,तुमने मेरी जान बचाई!
+Dialogue: 0,0:13:58.06,0:14:01.40,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे नहीं पता कि मैं तुम्हारा\Nएहसान कैसे चुकाऊँगी!
+Dialogue: 0,0:14:01.40,0:14:02.73,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}उसके बुखार के कारण ज़्यादा\Nजज़्बाती होने के लिए धन्यवाद\N- तुम एक फ़रिश्ता हो!
+Dialogue: 0,0:14:02.73,0:14:04.19,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}उसके बुखार के कारण ज़्यादा\Nजज़्बाती होने के लिए धन्यवाद\N- उह, ठीक है।
+Dialogue: 0,0:14:05.03,0:14:07.03,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}उसके बुखार के कारण ज़्यादा\Nजज़्बाती होने के लिए धन्यवाद\N- तो, ​​जैसा कि मैं कह रहा था...
+Dialogue: 0,0:14:07.86,0:14:11.66,My Love Story With Yamada-kun,,0000,0000,0000,,मैंने तुम्हें निर्दयी कहा था जबकि\Nतुम बड़े दयालु हो! माफ़ करना!
+Dialogue: 0,0:14:12.16,0:14:13.87,My Love Story With Yamada-kun,,0000,0000,0000,,अगर तुम्हें भी यह लग जाती है, तो मैं ख्याल रखूँगी\N- क्या तुमने कभी मुझसे ऐसा कहा?
+Dialogue: 0,0:14:13.87,0:14:16.87,My Love Story With Yamada-kun,,0000,0000,0000,,अगर तुम्हें भी यह लग जाती है, तो मैं ख्याल रखूँगी\N- लेकिन तुम शुरू से ही दयालु थे!
+Dialogue: 0,0:14:16.87,0:14:18.75,My Love Story With Yamada-kun,,0000,0000,0000,,अगर तुम्हें भी यह लग जाती है, तो मैं ख्याल रखूँगी\N- अगर ऐसे हिलोगी, तो तुम गिर जाओगी।
+Dialogue: 0,0:14:18.75,0:14:21.63,My Love Story With Yamada-kun,,0000,0000,0000,,अरे। माफ़ करना, मैंने उस पर पैर रख दिया।
+Dialogue: 0,0:14:21.63,0:14:22.46,My Love Story With Yamada-kun,,0000,0000,0000,,हह?
+Dialogue: 0,0:14:23.13,0:14:25.05,My Love Story With Yamada-kun,,0000,0000,0000,,वो किताब...
+Dialogue: 0,0:14:25.05,0:14:29.80,My Love Story With Yamada-kun,,0000,0000,0000,,आपके लिए, जो ब्रेकअप से गुज़रे हैं\N- मेरे पास करने के लिए कुछ नहीं था,\Nतो मैंने इसे पढ़ना शुरू कर दिया।
+Dialogue: 0,0:14:30.14,0:14:31.93,My Love Story With Yamada-kun,,0000,0000,0000,,यह एक बढ़िया किताब है, है ना?
+Dialogue: 0,0:14:31.93,0:14:34.97,My Love Story With Yamada-kun,,0000,0000,0000,,इसने मेरी पूरी तरह से मदद की, पता है!
+Dialogue: 0,0:14:35.47,0:14:36.85,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे कुछ समझ नहीं आया।
+Dialogue: 0,0:14:36.85,0:14:39.85,My Love Story With Yamada-kun,,0000,0000,0000,,इससे मुझे नींद आ गई\N- वैसे, यह ऐसा कुछ नहीं है\Nजिससे तुम जुडाव महसूस करो।
+Dialogue: 0,0:14:39.85,0:14:42.94,My Love Story With Yamada-kun,,0000,0000,0000,,इससे मुझे नींद आ गई\N- मुझे पूरा यकीन है कि तुम\Nउस किस्म के हो जो छोड़ देता है।
+Dialogue: 0,0:14:42.94,0:14:46.19,My Love Story With Yamada-kun,,0000,0000,0000,,नए आप के लिए टूटे दिल की दवा\N- नहीं, मैं ऐसा नहीं कहूँगा।\N- हाँ, हाँ!
+Dialogue: 0,0:14:46.19,0:14:48.65,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}तेज़ बुखार के कारण\N- तुम सचमुच बैचेन और डरावनी हो गई हो।
+Dialogue: 0,0:14:50.20,0:14:51.74,My Love Story With Yamada-kun,,0000,0000,0000,,आपे से बाहर होने से उसे सिरदर्द है...\N- आउ, आउ, आउ।
+Dialogue: 0,0:14:52.24,0:14:56.04,My Love Story With Yamada-kun,,0000,0000,0000,,आपे से बाहर होने से उसे सिरदर्द है...\N- वैसे, मुझे यकीन है कि छोड़ने वालों\Nके लिए भी अपने तरीके से यह कठिन है।
+Dialogue: 0,0:14:56.54,0:14:59.96,My Love Story With Yamada-kun,,0000,0000,0000,,लेकिन तुम ख़ास तौर पर दयालु हो,\Nइसलिए तुम्हें यह कमज़ोर बना रहा होगा।
+Dialogue: 0,0:15:05.50,0:15:06.51,My Love Story With Yamada-kun,,0000,0000,0000,,मैं...
+Dialogue: 0,0:15:07.92,0:15:12.05,My Love Story With Yamada-kun,,0000,0000,0000,,तुम जितना सोचती हो मैं उतना भला लड़का नहीं।
+Dialogue: 0,0:15:15.76,0:15:17.73,My Love Story With Yamada-kun,,0000,0000,0000,,ताकुमा भी मुझे ऐसे ही देखता था।
+Dialogue: 0,0:15:18.93,0:15:21.94,My Love Story With Yamada-kun,,0000,0000,0000,,जैसे वह शर्मिंदा हो और थक गया हो और\Nवह चाहता था कि वह गायब हो जाए।
+Dialogue: 0,0:15:21.94,0:15:23.73,My Love Story With Yamada-kun,,0000,0000,0000,,कोई बात नहीं। मुझे कोई दिक्कत नहीं है।
+Dialogue: 0,0:15:24.69,0:15:27.32,My Love Story With Yamada-kun,,0000,0000,0000,,यही रोमांस की ख़ास बात है।
+Dialogue: 0,0:15:27.32,0:15:28.36,My Love Story With Yamada-kun,,0000,0000,0000,,यह ऐसा ही है।
+Dialogue: 0,0:15:29.95,0:15:31.45,My Love Story With Yamada-kun,,0000,0000,0000,,भले ही उसने तुम्हें धोखा दिया हो?
+Dialogue: 0,0:15:32.28,0:15:33.28,My Love Story With Yamada-kun,,0000,0000,0000,,वैसे...
+Dialogue: 0,0:15:33.82,0:15:35.49,My Love Story With Yamada-kun,,0000,0000,0000,,अब जब यह अतीत की बात है...
+Dialogue: 0,0:15:36.04,0:15:40.87,My Love Story With Yamada-kun,,0000,0000,0000,,कभी-कभी खुशी होती है कि झूठ बोलने के बजाय\Nउसने मुझे साफ़ साफ़ कह दिया।
+Dialogue: 0,0:15:41.87,0:15:43.96,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}माफ़ करना, अकाने।{\i0}
+Dialogue: 0,0:15:43.96,0:15:47.05,My Love Story With Yamada-kun,,0000,0000,0000,,और मुझे सच में\Nअपमानित महसूस नहीं करना पड़ा।
+Dialogue: 0,0:15:48.34,0:15:49.17,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}माफ़ करना।{\i0}
+Dialogue: 0,0:15:49.92,0:15:50.76,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}माफ़ करना।{\i0}
+Dialogue: 0,0:15:51.18,0:15:53.59,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे पता था कि मेरे\Nकुछ भी कहने से उसका मन नहीं बदलेगा,
+Dialogue: 0,0:15:53.59,0:15:56.60,My Love Story With Yamada-kun,,0000,0000,0000,,इसलिए मैंने तुरंत ब्रेकअप स्वीकार कर लिया।
+Dialogue: 0,0:15:58.43,0:15:59.43,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}ठीक है।{\i0}
+Dialogue: 0,0:16:00.35,0:16:01.35,My Love Story With Yamada-kun,,0000,0000,0000,,किसी दिन...
+Dialogue: 0,0:16:01.35,0:16:04.56,My Love Story With Yamada-kun,,0000,0000,0000,,जब मैं ऐसी याद बन जाऊँ\Nजिसे वह पीछे मुड़कर देखे,
+Dialogue: 0,0:16:04.56,0:16:08.86,My Love Story With Yamada-kun,,0000,0000,0000,,मैं चाहूँगी कि मेरे रोने धोने के बजाय\Nवह मेरा मुस्कुराना याद करे।
+Dialogue: 0,0:16:09.99,0:16:11.82,My Love Story With Yamada-kun,,0000,0000,0000,,मैं चाहती हूँ कि वह सोचे कि...
+Dialogue: 0,0:16:12.32,0:16:14.99,My Love Story With Yamada-kun,,0000,0000,0000,,"वह एक अच्छी लड़की थी।\Nमुझे उसे जाने नहीं देना चाहिए था।"
+Dialogue: 0,0:16:17.45,0:16:19.20,My Love Story With Yamada-kun,,0000,0000,0000,,क्या तुम्हें नहीं लगता कि यह बेहतर है?
+Dialogue: 0,0:16:25.33,0:16:26.79,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}क्या तुम्हें...{\i0}
+Dialogue: 0,0:16:28.09,0:16:29.42,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}मुझ पर दया आती है?{\i0}
+Dialogue: 0,0:16:31.72,0:16:34.09,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अलविदा, अकितो।{\i0}
+Dialogue: 0,0:16:41.64,0:16:43.23,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}माफ़ करना!{\i0}
+Dialogue: 0,0:16:43.23,0:16:46.31,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}हमेशा मेरे लिए\Nवहाँ होने के लिए धन्यवाद!{\i0}
+Dialogue: 0,0:16:49.78,0:16:50.78,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अलविदा!{\i0}
+Dialogue: 0,0:17:09.09,0:17:10.38,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे भी ऐसा ही लगता है।
+Dialogue: 0,0:17:20.22,0:17:21.72,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}रुरिहाइम\Nयामादा\Nअकाने
+Dialogue: 0,0:17:26.48,0:17:27.44,My Love Story With Yamada-kun,,0000,0000,0000,,क्या बुखार कम हुआ?
+Dialogue: 0,0:17:28.36,0:17:30.11,My Love Story With Yamada-kun,,0000,0000,0000,,हालाँकि मुझे नहीं पता कि यह बढ़ा कब था\N- लगता है यह कम हुआ।
+Dialogue: 0,0:17:30.94,0:17:34.32,My Love Story With Yamada-kun,,0000,0000,0000,,हालाँकि मुझे नहीं पता कि यह बढ़ा कब था\N- क्या मैं वह योगर्ट खा लूँ जो तुम लाए?
+Dialogue: 0,0:17:34.32,0:17:35.24,My Love Story With Yamada-kun,,0000,0000,0000,,खा लो।
+Dialogue: 0,0:17:40.83,0:17:42.70,My Love Story With Yamada-kun,,0000,0000,0000,,चबाना\N- यह इतना अच्छा है कि तुम रोने लगी?
+Dialogue: 0,0:17:42.70,0:17:44.79,My Love Story With Yamada-kun,,0000,0000,0000,,चबाना\Nरोना\N- निगलने में दर्द होता है।
+Dialogue: 0,0:17:44.79,0:17:45.62,My Love Story With Yamada-kun,,0000,0000,0000,,चबाना\Nरोना\N- ओह।
+Dialogue: 0,0:17:47.83,0:17:51.46,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अगर यामादा के अलावा\Nवहाँ कोई और बैठा होता...{\i0}
+Dialogue: 0,0:17:52.09,0:17:54.38,My Love Story With Yamada-kun,,0000,0000,0000,,नींद आना\N- {\i1}मैं पक्का घबरा गई होती।{\i0}
+Dialogue: 0,0:17:54.38,0:18:00.72,My Love Story With Yamada-kun,,0000,0000,0000,,- मुझे उसके फरिश्ते पंख दिखते हैं...\N- {\i1}उसके पास में होने से\Nमुझे सुरक्षित और सलामत महसूस क्यों होता है?{\i0}
+Dialogue: 0,0:18:01.93,0:18:05.06,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}वैसे, यह उसकी कठिन परीक्षा रही होगी।{\i0}
+Dialogue: 0,0:18:05.56,0:18:07.69,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}वह औरतों के आसपास असहज है।{\i0}
+Dialogue: 0,0:18:09.19,0:18:10.31,My Love Story With Yamada-kun,,0000,0000,0000,,योगर्ट के लिए शुक्रिया!
+Dialogue: 0,0:18:10.44,0:18:12.86,My Love Story With Yamada-kun,,0000,0000,0000,,क्या इसे वहाँ रख दोगे, प्लीज़?
+Dialogue: 0,0:18:12.86,0:18:13.73,My Love Story With Yamada-kun,,0000,0000,0000,,ज़रूर।
+Dialogue: 0,0:18:15.57,0:18:16.40,My Love Story With Yamada-kun,,0000,0000,0000,,ओह...
+Dialogue: 0,0:18:17.61,0:18:18.61,My Love Story With Yamada-kun,,0000,0000,0000,,अरे, नहीं।
+Dialogue: 0,0:18:18.61,0:18:19.49,My Love Story With Yamada-kun,,0000,0000,0000,,हह?
+Dialogue: 0,0:18:19.49,0:18:20.41,My Love Story With Yamada-kun,,0000,0000,0000,,ओह।
+Dialogue: 0,0:18:20.41,0:18:21.24,My Love Story With Yamada-kun,,0000,0000,0000,,ओह?
+Dialogue: 0,0:18:21.58,0:18:23.62,My Love Story With Yamada-kun,,0000,0000,0000,,- मे-मेरा पैर!\N- हह?
+Dialogue: 0,0:18:23.62,0:18:25.41,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे ऐंठन हो रही है।
+Dialogue: 0,0:18:25.41,0:18:27.37,My Love Story With Yamada-kun,,0000,0000,0000,,ऐंठन! आउच! आउच!
+Dialogue: 0,0:18:27.37,0:18:28.29,My Love Story With Yamada-kun,,0000,0000,0000,,अपना पैर बाहर फैलाओ।
+Dialogue: 0,0:18:28.29,0:18:30.17,My Love Story With Yamada-kun,,0000,0000,0000,,आउ!
+Dialogue: 0,0:18:31.09,0:18:32.25,My Love Story With Yamada-kun,,0000,0000,0000,,तुम्हें इसे फैलाना पड़ेगा।
+Dialogue: 0,0:18:33.75,0:18:35.26,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}पीड़ा में बेहोशी
+Dialogue: 0,0:18:36.63,0:18:37.76,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}हे भगवान।{\i0}
+Dialogue: 0,0:18:38.18,0:18:39.01,My Love Story With Yamada-kun,,0000,0000,0000,,अकाने...
+Dialogue: 0,0:18:43.26,0:18:45.39,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे अपना पैर दो।
+Dialogue: 0,0:18:45.56,0:18:47.43,My Love Story With Yamada-kun,,0000,0000,0000,,आउ!
+Dialogue: 0,0:18:47.43,0:18:49.35,My Love Story With Yamada-kun,,0000,0000,0000,,ये सहन नहीं होता! आउच!
+Dialogue: 0,0:18:49.35,0:18:50.40,My Love Story With Yamada-kun,,0000,0000,0000,,आउ!
+Dialogue: 0,0:18:50.40,0:18:52.40,My Love Story With Yamada-kun,,0000,0000,0000,,दर्द हो रहा है! प्लीज़, मुझे मत छुओ!
+Dialogue: 0,0:18:52.77,0:18:54.15,My Love Story With Yamada-kun,,0000,0000,0000,,चुप रहो।
+Dialogue: 0,0:18:54.15,0:18:55.41,My Love Story With Yamada-kun,,0000,0000,0000,,नहीं!
+Dialogue: 0,0:18:56.28,0:18:57.24,My Love Story With Yamada-kun,,0000,0000,0000,,घुमाओ\N- मजबूत बनो।\N- आउ! आउ!
+Dialogue: 0,0:18:57.24,0:19:01.37,My Love Story With Yamada-kun,,0000,0000,0000,,घुमाओ\N- दर्द होता है! दर्द होता है! दर्द होता है! आउच।
+Dialogue: 0,0:19:07.08,0:19:08.75,My Love Story With Yamada-kun,,0000,0000,0000,,यह ठीक हो रहा है।
+Dialogue: 0,0:19:09.62,0:19:10.46,My Love Story With Yamada-kun,,0000,0000,0000,,है ना?
+Dialogue: 0,0:19:12.79,0:19:14.59,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे लगा कि मेरा मरना तय था।
+Dialogue: 0,0:19:14.59,0:19:16.09,My Love Story With Yamada-kun,,0000,0000,0000,,तुम बड़ी ड्रामेबाज़ हो।
+Dialogue: 0,0:19:17.84,0:19:20.13,My Love Story With Yamada-kun,,0000,0000,0000,,मैं बता रही हूँ, यह दर्द कर रहा था।
+Dialogue: 0,0:19:27.06,0:19:27.89,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अरे?{\i0}
+Dialogue: 0,0:19:28.35,0:19:33.15,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}लगता है... वह मुझे ही देख रहा है।{\i0}
+Dialogue: 0,0:19:34.57,0:19:39.15,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}अरे, मुझे उस इंसान के साथ इतना...{\i0}
+Dialogue: 0,0:19:41.53,0:19:44.87,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}तनावमुक्त और सुरक्षित क्यों लगता है?{\i0}
+Dialogue: 0,0:19:46.70,0:19:47.54,My Love Story With Yamada-kun,,0000,0000,0000,,हं?
+Dialogue: 0,0:19:50.04,0:19:50.79,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}मैंने वह चम्मच उठाई जो तुमने गिराई थी
+Dialogue: 0,0:19:50.79,0:19:51.54,My Love Story With Yamada-kun,,0000,0000,0000,,उसने अपने सिर पर चोट लगाई\Nधड़क धड़क
+Dialogue: 0,0:19:52.83,0:19:54.42,My Love Story With Yamada-kun,,0000,0000,0000,,क्या? मैं दूर नहीं गई, ठीक है?
+Dialogue: 0,0:19:56.96,0:19:58.01,My Love Story With Yamada-kun,,0000,0000,0000,,ओह।
+Dialogue: 0,0:19:58.51,0:20:00.47,My Love Story With Yamada-kun,,0000,0000,0000,,क्या? तुम हँस क्यों रहे हो?
+Dialogue: 0,0:20:02.34,0:20:03.47,My Love Story With Yamada-kun,,0000,0000,0000,,कोई कारण नहीं है।
+Dialogue: 0,0:20:04.97,0:20:06.35,My Love Story With Yamada-kun,,0000,0000,0000,,तुम हँस क्यों रहे हो?
+Dialogue: 0,0:20:06.35,0:20:08.93,My Love Story With Yamada-kun,,0000,0000,0000,,जैसा तुम सोचते हो यह ऐसा नहीं है!\Nऐसा नहीं है, ठीक है?
+Dialogue: 0,0:21:38.94,0:21:40.98,My Love Story With Yamada-kun,,0000,0000,0000,,ऐसा नहीं है, ठीक है?
+Dialogue: 0,0:21:43.74,0:21:45.74,My Love Story With Yamada-kun,,0000,0000,0000,,ठंडा सेक\Nठंडा पैक\N- ठीक है, अब मैं जा रहा हूँ।
+Dialogue: 0,0:21:46.03,0:21:47.87,My Love Story With Yamada-kun,,0000,0000,0000,,नींद न करने के बावजूद तुम स्कूल जा रहे हो?
+Dialogue: 0,0:21:48.28,0:21:50.08,My Love Story With Yamada-kun,,0000,0000,0000,,हाँ। मुझे इसकी आदत है।
+Dialogue: 0,0:21:50.58,0:21:55.04,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे सच में खेद है। अगर तुम बीमार\Nमहसूस करने लगो, तो मुझे बताना, ठीक है?
+Dialogue: 0,0:21:55.75,0:21:57.79,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}उसका दिमाग ठिकाने आने के बाद ये सुना\N- और इतना सब करने के लिए धन्यवाद,\Nजैसे अस्पताल ले जाना।
+Dialogue: 0,0:21:59.04,0:22:00.92,My Love Story With Yamada-kun,,0000,0000,0000,,{\an8}उसका दिमाग ठिकाने आने के बाद ये सुना\N- मैं तुम्हें बाद में एहसान लौटा दूँगी।
+Dialogue: 0,0:22:02.25,0:22:05.42,My Love Story With Yamada-kun,,0000,0000,0000,,मैंने सच में इतना कुछ नहीं किया है,\Nइसलिए प्लीज़ इसकी चिंता मत करो।
+Dialogue: 0,0:22:06.38,0:22:08.18,My Love Story With Yamada-kun,,0000,0000,0000,,उन्होंने कहा है कि एक दिन रुको और देखो,
+Dialogue: 0,0:22:08.18,0:22:11.60,My Love Story With Yamada-kun,,0000,0000,0000,,फिर दिन के दौरान\Nफिर से जाँच कराने आना,
+Dialogue: 0,0:22:11.60,0:22:13.10,My Love Story With Yamada-kun,,0000,0000,0000,,इसलिए प्लीज़ ऐसा ज़रूर करना।
+Dialogue: 0,0:22:13.60,0:22:16.69,My Love Story With Yamada-kun,,0000,0000,0000,,वह एंडो क्लिनिक था, है ना\N- ज़रूर। चिंता मत करो।
+Dialogue: 0,0:22:17.31,0:22:20.69,My Love Story With Yamada-kun,,0000,0000,0000,,ऐसा लगता है कि वे सच में\Nविस्तृत परीक्षण नहीं कर सकते।
+Dialogue: 0,0:22:21.65,0:22:24.69,My Love Story With Yamada-kun,,0000,0000,0000,,खैर, चूँकि तुम आई.वी. के बाद\Nकाफी बेहतर हो गई हो,
+Dialogue: 0,0:22:24.69,0:22:26.20,My Love Story With Yamada-kun,,0000,0000,0000,,तो लगता है वे बस सुनिश्चित होना चाहते हैं।
+Dialogue: 0,0:22:30.16,0:22:31.58,My Love Story With Yamada-kun,,0000,0000,0000,,ठीक है, मुझे रहने देने के लिए धन्यवाद।
+Dialogue: 0,0:22:33.83,0:22:36.58,My Love Story With Yamada-kun,,0000,0000,0000,,माफ़ करना। मुझे नहीं पता था\Nकि तुम वहीं खड़ी हो।
+Dialogue: 0,0:22:37.08,0:22:40.25,My Love Story With Yamada-kun,,0000,0000,0000,,अरे, माफ़ करना! मैं बहुत करीब आ गई।
+Dialogue: 0,0:22:41.13,0:22:42.38,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}ऐसा लगता है...{\i0}
+Dialogue: 0,0:22:43.13,0:22:45.59,My Love Story With Yamada-kun,,0000,0000,0000,,{\i1}जैसे मेरा शरीर अपने आप ही\Nउसकी ओर खिंचता जा रहा है।{\i0}
+Dialogue: 0,0:22:51.35,0:22:52.64,My Love Story With Yamada-kun,,0000,0000,0000,,ओह?
+Dialogue: 0,0:22:53.22,0:22:56.52,My Love Story With Yamada-kun,,0000,0000,0000,,अकाने, मुझे जाना होगा।
+Dialogue: 0,0:22:57.35,0:22:59.69,My Love Story With Yamada-kun,,0000,0000,0000,,हह? क्या?
+Dialogue: 0,0:22:59.90,0:23:02.61,My Love Story With Yamada-kun,,0000,0000,0000,,म-म-माफ़ करना! तुम सोच रहे हो\Nवैसा नहीं है! प्लीज़, जाओ!
+Dialogue: 0,0:23:02.61,0:23:03.44,My Love Story With Yamada-kun,,0000,0000,0000,,तुम ठीक हो?
+Dialogue: 0,0:23:03.44,0:23:04.94,My Love Story With Yamada-kun,,0000,0000,0000,,क्या तुम अकेली हो?\N- हाँ! मैं ठीक हूँ! तो प्लीज़ जाओ!
+Dialogue: 0,0:23:04.94,0:23:06.94,My Love Story With Yamada-kun,,0000,0000,0000,,मुझे मालूम है! जब अस्पताल में\Nमेरी जाँच हो जाएगी, तो
+Dialogue: 0,0:23:06.94,0:23:09.53,My Love Story With Yamada-kun,,0000,0000,0000,,क्या मैं तुम्हें बताऊँ कि यह कैसा रहा?\Nमुझे यकीन है कि यह बस सर्दी—
+Dialogue: 0,0:23:09.53,0:23:10.53,My Love Story With Yamada-kun,,0000,0000,0000,,- हह?\N- हह?
+Dialogue: 0,0:23:10.53,0:23:12.49,My Love Story With Yamada-kun,,0000,0000,0000,,ओह, माफ़ करना, बेशक\Nतुम्हें कोई दिलचस्पी नहीं है!
+Dialogue: 0,0:23:12.49,0:23:14.41,My Love Story With Yamada-kun,,0000,0000,0000,,- हह?\N- मु-मु-मुझे बस लगा कि शायद
+Dialogue: 0,0:23:14.41,0:23:16.00,My Love Story With Yamada-kun,,0000,0000,0000,,- मेरी सर्दी तुम्हें लग गई!\N- अरे, हाँ।
+Dialogue: 0,0:23:16.00,0:23:19.50,My Love Story With Yamada-kun,,0000,0000,0000,,मैंने सोचा कि शायद तुम\Nचिंतित थे, बस यही बात है!
+Dialogue: 0,0:23:21.25,0:23:23.00,My Love Story With Yamada-kun,,0000,0000,0000,,फिर... प्लीज़ मुझे बताना।
+Dialogue: 0,0:23:23.00,0:23:23.84,My Love Story With Yamada-kun,,0000,0000,0000,,ठीक है!
+Dialogue: 0,0:23:28.34,0:23:29.26,My Love Story With Yamada-kun,,0000,0000,0000,,अपना ध्यान रखना।
+
+ 
